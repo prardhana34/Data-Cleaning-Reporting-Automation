@@ -1,0 +1,1281 @@
+Customer Name,Email,Region,Sales,Revenue,Date,Product Category
+Jane  Brown,user581@gmail.com,Central,81.99857105906723,995.6174855680978,2023-08-05,Food
+William  Taylor,user695@gmail.com,North,1281.5193542589266,7591.47328351554,2023-11-27,electronics 
+Emma  Johnson,user899@yahoo.com,South,1662.831690896271,14370.723206825716,2023-06-19,electronics 
+Mike  Anderson,user770@company.com,south,656.3644167316467,11959.879835049052,2023-02-10,  FURNITURE
+john  Davis,user743@company.com,  North  ,4336.8765914764945,12293.57355678873,2023-01-14,Furniture
+Jane  Smith,user346@,  North  ,3657.451369530705,2442.3378649986184,2023-12-13,Electronics
+Mike  Johnson,user239@company.com,West,1412.433946133191,9104.135855340035,2023-08-28,electronics 
+Emma  Wilson,user464@company.com,EAST,2924.193868252689,,2023-04-10,Clothing
+Mike  Taylor,user405@mail.com,North,0.0,13764.444014100218,2023-02-10,Clothing
+David  Brown,user986@mail.com,North,2754.7150173500536,678.1118754604232,09-14-2023,Clothing
+JANE    JOHNSON,user706@mail.com,EAST,734.9393938667552,2407.1367802470786,2023-12-08,Beauty Products
+David  Lee,user572@company.com,Central,2841.2699592242416,11660.497114207488,2023-07-27,Furniture
+Lisa  Wilson,user65@gmail.com,East,3203.6187690809907,12562.04080341495,2023-03-07,Beauty Products
+JANE  Brown,user44@company.com,North,173.6097274793955,8817.024013908062,2023-02-14,Food
+William  smith ,user1098@gmail.com,West,-250.26833910615727,3581.0089783636417,01/04/2023,Electronics
+Emma    JOHNSON,  user526@gmail.com  ,East,1689.1751213625414,,2023-06-11,Furniture
+JANE    JOHNSON,user1159@outlook.com,North,1772.8571796127364,13137.629626185157,03-06-2023,Beauty
+JANE  Williams,user477@outlook.com,northeast,1120.847249272594,863.2420164242675,2023-04-23,Beauty Products
+Tom  smith ,  user630@gmail.com  ,East,4028.5884182582254,14535.338889609286,2023-09-23,Beauty Products
+Robert  Lee,user1045@company.com,SOUTH,2397.8278910987297,1993.828945184032,2023-11-12,Beauty Products
+Lisa  Williams,user1040@company.com,Central,,8892.898348305478,2023-11-07,Clothing
+Jennifer  Wilson,user196@gmail.com,  Central,2445.9018339215504,519.010443541064,,Furniture
+William  Wilson,user231@outlook.com,northeast,4296.877700029533,11317.427378861621,2023-08-20,  FURNITURE
+Mary  smith ,user832@outlook.com,North,1050.6395261650903,14988.18875425727,2023-04-13,Beauty
+Jane  Williams,user333@company.com,west ,4207.110743407267,764.3625817387455,2023-11-30,Food
+Mary  smith ,user1068@mail.com,EAST,4376.367672978143,8356.479834038286,2023-12-05,Electronics
+Sarah  Smith,user394@outlook.com,South,288.0569365395754,1321.9600440019958,01/30/2023,Electronics
+JANE  Jones,user342@yahoo.com,West,1305.4959997944895,2325.786379773838,2023-12-09,electronics 
+David  Garcia,user198@outlook.com,EAST,2886.5588930641275,1523.8306489791948,2023-07-18,electronics 
+Lisa    JOHNSON,user1142@mail.com,south,1723.0086748256888,8077.026002312075,2023-02-17,food
+Mike  Davis,user365@outlook.com,south,,3611.6697651806858,2023-01-01,Beauty Products
+Mike  Lee,user184@gmail.com,North,4190.6675285592655,5804.217582049685,2023-07-04,Furniture
+Tom  Davis,user1026@mail.com,south,3155.9660988920605,10188.697393276301,,Beauty
+Jane  Williams,user128@mail.com,Central,1154.1572046366466,9312.446813104425,,Food
+Mary  Jones,user923@company.com,North,3105.111424228985,6384.436204848276,2023-07-13,Furniture
+Sarah    JOHNSON,user694@yahoo.com,  North  ,,1383.1300465449697,2023-11-26,electronics 
+Mary  smith ,email,West,1990.8632056776348,9360.628988107323,2023-02-21,Clothing
+john    JOHNSON,user240@company.com,North,2852.0546499184175,6319.0058328270525,2023-08-29,Beauty
+Michael  Garcia,user1176@company.com,south,1245.926318357027,2022.6424924524313,,CLOTHING
+Tom    JOHNSON,user671@mail.com,west ,4299.606950030195,10279.31589227329,2023-11-03,Clothing
+Jennifer  Martinez,user442@mail.com,  Central,,10231.578480331707,2023-03-19,Clothing
+Mary  Johnson,user1146@yahoo.com,South,967.7738093515688,66033.1377368216,2023-02-21,Food
+Sarah  Taylor,user221@,Central,309.33691319456307,12330.650238020618,2023-08-10,Beauty
+Mike  Martinez,user23@yahoo.com,south,1037.5513089015617,4517.028827387881,2023-01-24,Furniture
+Michael  Martinez,user423@yahoo.com,North,352.46810471717987,11822.172919529758,2023-02-28,Clothing
+David  Smith,user667@gmail.com,East,1677.6719583506163,248.54159754432558,2023-10-30,CLOTHING
+Tom  Martinez,user297@gmail.com,west ,4960.215598831284,172.53927406699808,2023-10-25,Electronics
+Emma  Garcia,invalid_email,EAST,4982.171553711324,2533.9813011730316,2023-02-13,Furniture
+William  Johnson,user1115@yahoo.com,west ,1768.6012294329491,6158.884250586059,2023-01-21,CLOTHING
+Robert    JOHNSON,user712@company.com,  Central,3936.0664091798344,1260.3969374602323,14-12-2023,Furniture
+Mary  Taylor,user771@mail.com,North,1453.8592209148244,11376.159421245715,2023-02-11,Clothing
+Jennifer  smith ,user852@company.com,North,481.19098283409846,5061.053554134131,2023-05-03,Food
+John  Williams,user81@gmail.com,East,969.3787064256688,1084.224086550185,2023-03-23,food
+Lisa  Smith,user63@mail.com,west ,199.01416744602875,51232.220231816136,,Food
+john  Brown,user123@yahoo.com,North,506.23139443853995,10175.316620712434,2023-05-04,Furniture
+Mike  smith ,user1052@outlook.com,North,433.5407202723102,1098.1673064981292,2023-11-19,  FURNITURE
+Mike  Martinez,user78@mail.com,North,,7088.471601796464,,food
+Lisa  Wilson,user983@outlook.com,  Central,,6126.91686033345,2023-09-11,Furniture
+David  Lee,user277@,northeast,452.0866922930297,,2023-10-05,Electronics
+Jane  Anderson,user1093@mail.com,  Central,2312.4453133655925,5737.37896707144,2023-12-30,Beauty Products
+Tom    JOHNSON,user754@company.com,  Central,653.3035338178489,10197.454962653705,2023-01-25,Beauty Products
+Jennifer  Williams,user585@mail.com,SOUTH,2944.8976659636646,7933.978016580059,2023-08-09,food
+john  Williams,user352@mail.com,SOUTH,3266.450831483283,14022.861230953455,,CLOTHING
+JANE  Davis,  user254@gmail.com  ,West,3651.26968961422,11221.655467146751,2023-09-12,Furniture
+Lisa  smith ,  user708@gmail.com  ,North,1287.365809800707,8445.72814683929,2023-12-10,Furniture
+Jennifer  Wilson,user716@gmail.com,  Central,278.0121652257883,7595.351838599619,2023-12-18,electronics 
+Jennifer  Garcia,user1077@mail.com,  North  ,3911.238030848215,9428.861719606997,2023-12-14,Food
+JANE  Davis,user374@gmail.com,South,2470.7270877727187,7641.483805150201,2023-01-10,Electronics
+John  Smith,user@,west ,,14663.828944639783,2023-07-30,CLOTHING
+Robert  Brown,user244@yahoo.com,EAST,4170.199521321925,3251.450564298344,09/02/2023,Furniture
+JANE  Lee,user741@yahoo.com,northeast,3394.1545291588222,4654.961823576279,2023-01-12,food
+Mary  Wilson,user548@mail.com,south,2912.880827426873,1357.126356933725,2023-07-03,CLOTHING
+Sarah  Wilson,user1047@outlook.com,SOUTH,2029.9159405531643,750.5478378238271,2023-11-14,Beauty
+JANE  Lee,user32@yahoo.com,East,4997.810631089671,9463.263668850746,2023-02-02,  FURNITURE
+David  Anderson,user76@company.com,northeast,754.1634368952364,,2023-03-18,Beauty
+Sarah  Lee,user339@gmail.com,northeast,3971.3464142682965,1175.9764614943003,2023-12-06,Beauty
+Robert  Wilson,user756@outlook.com,North,389.8108974319676,10491.97263964816,2023-01-27,Electronics
+John  Jones,user478@mail.com,south,4185.094024907018,6074.4578676564415,2023-04-24,CLOTHING
+Emma    JOHNSON,user912@mail.com,  Central,4296.777824286777,8081.334919748871,2023-07-02,Furniture
+Mary  Smith,user1006@company.com,  North  ,3794.4328855451135,,2023-10-04,CLOTHING
+JANE  Lee,user1069@mail.com,West,4140.999816986306,2516.532248877373,12-06-2023,Clothing
+Jennifer  Smith,user220@company.com,North,1735.6969356254897,-184.50916418761676,2023-08-09,Furniture
+Sarah  Davis,invalid_email,EAST,3398.594560126992,13883.461891061119,2023-11-03,  FURNITURE
+Emma  Martinez,user828@outlook.com,North,2091.214112009671,7822.948964194827,,Beauty Products
+Lisa  Davis,user893@gmail.com,West,2120.5409999127555,10378.373024174798,2023-06-13,Electronics
+Jane  Lee,user467@company.com,North,0.0,14068.46946874666,2023-04-13,electronics 
+David  Jones,user844@company.com,  Central,4586.621298021795,323.8358755104378,2023-04-25,Electronics
+Michael  Taylor,user885@company.com,East,316.22072267802065,8825.502100808657,2023-06-05,Electronics
+Jane  Martinez,invalid_email,Central,3070.470244479881,12828.445117153698,2023-01-25,CLOTHING
+Mary  Jones,invalid_email,North,695.9812573800618,6342.045436667542,2023-08-07,Furniture
+Robert  Anderson,user101@mail.com,  North  ,3470.7262730593457,472.2628259995568,2023-04-12,CLOTHING
+John  Anderson,user542@outlook.com,North,4377.821303978549,9056.258394204911,2023-06-27,food
+Jane  Wilson,user589@outlook.com,Central,2630.816256295019,13391.67701712444,2023-08-13,Furniture
+Lisa  Johnson,user558@company.com,EAST,104.83883534183289,10786.003560996689,2023-07-13,Beauty
+Robert  Williams,user208@company.com,northeast,0.0,1351.042195356228,2023-07-28,  FURNITURE
+Jennifer  Martinez,user58@gmail.com,South,377.5176847304802,11065.214054971837,2023-02-28,CLOTHING
+Robert  Taylor,user420@gmail.com,northeast,1920.304107949574,875.1539499387587,2023-02-25,CLOTHING
+William  Jones,user909@outlook.com,North,1468.045001835689,7335.89793707867,2023-06-29,food
+Mike  Wilson,user1112@gmail.com,South,480.4867502668686,,2023-01-18,Beauty Products
+Mary  Smith,user1006@company.com,  North  ,3794.4328855451135,,2023-10-04,CLOTHING
+Mary    JOHNSON,user599@company.com,North,1954.4262537118525,13248.373751078967,2023-08-23,CLOTHING
+Jane  Martinez,user485@gmail.com,SOUTH,3932.807092403347,2936.6886158258176,2023-05-01,Furniture
+JANE    JOHNSON,user514@yahoo.com,North,275.64653184591054,13502.740199935017,05-30-2023,Beauty
+Robert  Garcia,user451@company.com,EAST,1629.6612746112896,933.3026169105624,,Beauty
+Mary  Brown,user49@yahoo.com,East,908.805449257359,11160.25147533577,,CLOTHING
+Robert  Lee,user1010@yahoo.com,West,4243.9835793154825,9988.008339432765,2023-10-08,Beauty
+Lisa  Smith,user552@company.com,North,742.9375147727262,,2023-07-07,Furniture
+JANE  Martinez,user438@company.com,Central,3118.8443961271128,9413.864135029276,2023-03-15,Clothing
+David  Wilson,user86@yahoo.com,south,1740.0550845412765,10758.302426884122,2023-03-28,  FURNITURE
+Lisa  Jones,user309@yahoo.com,North,2173.8587280481966,,11-06-2023,Furniture
+John  Lee,user415@outlook.com,North,,616.2955762288544,2023-02-20,electronics 
+Mike  Smith,user834@outlook.com,South,494.3095277727778,2480.2669574857687,2023-04-15,Furniture
+Mike  Wilson,user490@gmail.com,northeast,2879.457864940572,8720.60259096238,2023-05-06,  FURNITURE
+Mike  smith ,user328@mail.com,South,4037.353272201482,59144.65265343343,2023-11-25,Beauty Products
+Sarah  Anderson,user265@yahoo.com,North,3500.9602760830035,3143.4213722523064,2023-09-23,electronics 
+Jennifer  Williams,user826@company.com,  North  ,2610.6027366536528,11239.197208681693,2023-04-07,electronics 
+David  Williams,user673@company.com,North,3722.78976109423,12698.11108152435,2023-11-05,Clothing
+William  Taylor,user549@yahoo.com,North,2633.3274243818187,,2023-07-04,Electronics
+Emma  Davis,user851@yahoo.com,East,2351.9298543935042,8507.824175828135,2023-05-02,Clothing
+Sarah  Davis,user841@outlook.com,northeast,1447.7211992611483,12119.619235977336,2023-04-22,Food
+Michael  Williams,user1085@outlook.com,North,3542.7957586822504,8756.431940810728,2023-12-22,Beauty
+Jane  Williams,user802@outlook.com,West,4154.295669406492,1568.3480860528416,2023-03-14,Beauty
+Mike  Anderson,user787@company.com,SOUTH,841.4048286638848,,2023-02-27,CLOTHING
+JANE  Smith,user308@company.com,West,76.75437217971586,10565.83995140641,2023-11-05,Furniture
+Jane    JOHNSON,  user583@gmail.com  ,North,1463.8486433831033,2971.0973109252227,2023-08-07,Furniture
+William  Taylor,user678@yahoo.com,west ,4253.035198795446,3462.40228747562,2023-11-10,Electronics
+Michael  Garcia,user845@outlook.com,west ,1046.2557512656385,8863.341230271013,2023-04-26,Clothing
+David  Jones,user286@company.com,west ,,13906.122209953879,2023-10-14,  FURNITURE
+Robert  smith ,user351@company.com,North,2330.315657675771,12285.54889613624,,Furniture
+Michael  Wilson,test@,EAST,4643.856163632799,7682.390302096262,2023-06-07,Electronics
+JANE  Davis,user303@,west ,511.693661551941,3260.010438412928,2023-10-31,Electronics
+Mary  Wilson,user597@gmail.com,North,864.871540520699,5010.0031652325515,2023-08-21,Furniture
+John  Lee,user1000@yahoo.com,  North  ,3610.2103742685263,4715.02540929558,2023-09-28,Furniture
+john  smith ,user752@outlook.com,  Central,4300.8690777015845,3912.5008581019706,2023-01-23,Food
+Jane  Brown,  user29@gmail.com  ,West,3814.8494301536475,58177.68972650937,01/30/2023,  FURNITURE
+Mike  Wilson,user1015@yahoo.com,west ,93.44719914225084,403.0821200444469,2023-10-13,Beauty Products
+Sarah  smith ,user155@gmail.com,northeast,2132.7679487413325,13447.6544002469,2023-06-05,Clothing
+Mary  Johnson,user31@company.com,Central,2588.96471563509,4596.820832331211,2023-02-01,Food
+Tom  smith ,user222@company.com,South,3032.1247377346094,,2023-08-11,Furniture
+Jennifer  Anderson,user413@mail.com,SOUTH,,14162.119094959015,,Clothing
+John  Taylor,user383@outlook.com,  Central,3912.721920563785,8859.744640932737,2023-01-19,food
+JANE  smith ,user70@mail.com,  North  ,1784.5455875504772,9787.788780040235,2023-03-12,  FURNITURE
+Jennifer  Martinez,user261@outlook.com,North,1837.3198953881342,6292.853952234412,2023-09-19,Clothing
+Sarah  Jones,user806@mail.com,  North  ,1000.4796194631818,10609.809915892361,2023-03-18,Furniture
+Jennifer  Williams,user247@gmail.com,west ,483.5769221594347,10788.854333538304,2023-09-05,Beauty Products
+Tom  Lee,user453@yahoo.com,  North  ,,9425.033805237399,2023-03-30,electronics 
+Mary  Taylor,user1083@company.com,  North  ,2278.6696190294556,7677.058733426231,2023-12-20,Electronics
+Tom  Brown,user447@company.com,south,1516.8127194040103,3809.7557975043387,03-24-2023,electronics 
+Lisa  Wilson,user590@mail.com,North,3228.328211394375,9464.70811124516,2023-08-14,Furniture
+Robert  Jones,user390@yahoo.com,west ,2729.803383491819,11698.583261042859,2023-01-26,Furniture
+JANE  Taylor,user536@yahoo.com,North,2959.1002405233526,,2023-06-21,Furniture
+Jane  Davis,user48@yahoo.com,North,986.2385451137739,13033.193919236839,2023-02-18,  FURNITURE
+john  Brown,user113@mail.com,North,4516.944514766212,12310.485712252179,2023-04-24,Beauty
+William  Davis,user721@outlook.com,North,58.136597706625935,-955.7664486893407,2023-12-23,electronics 
+Tom  Smith,user259@outlook.com,  Central,811.8045282341798,3627.1350902221106,2023-09-17,CLOTHING
+Mike  Taylor,user614@gmail.com,northeast,4048.203208908324,4007.887395043275,2023-09-07,Clothing
+Jane  Wilson,user747@mail.com,North,,6239.06431037968,2023-01-18,Beauty Products
+Mike  Johnson,user506@company.com,South,357.10501393494377,10129.359087055476,05-22-2023,Food
+Jennifer  Wilson,user196@gmail.com,  Central,2445.9018339215504,519.010443541064,,Furniture
+Michael  Davis,user107@mail.com,East,3687.882944604726,10939.040630163196,,Electronics
+Mike  Brown,user1001@gmail.com,west ,699.8754614238799,11910.670903599093,2023-09-29,  FURNITURE
+Jane  Garcia,user1027@,East,1063.771924828237,-429.58272160654406,2023-10-25,food
+JANE  Brown,user677@outlook.com,West,4799.387305629289,8102.543488292542,2023-11-09,electronics 
+Lisa  Brown,user181@gmail.com,EAST,,10331.51131468953,2023-07-01,Beauty
+William  Lee,user1179@mail.com,SOUTH,3710.926827247626,1172.5141951034936,2023-03-26,Furniture
+David  Jones,user570@yahoo.com,North,174.7355193642947,209.63166141867657,2023-07-25,Electronics
+JANE  Smith,user233@company.com,west ,,8775.337987158537,2023-08-22,Furniture
+Jane  Garcia,user1193@yahoo.com,North,4337.82380136445,11098.446247141177,2023-04-09,Electronics
+Sarah  Davis,user@,North,1113.8368303642599,2705.7706493034534,03-16-2023,Clothing
+Mike  Williams,user425@yahoo.com,North,614.992848082679,2353.8378384938715,2023-03-02,Electronics
+John  Martinez,user722@gmail.com,EAST,320.92689927868014,3823.325335820412,12-24-2023,electronics 
+John  Martinez,user620@yahoo.com,south,293.64352697677,14125.05604071129,2023-09-13,Clothing
+John  Johnson,  user168@gmail.com  ,North,281.5899326102542,13863.597798563964,2023-06-18,Beauty Products
+Mary  Martinez,user575@gmail.com,SOUTH,3991.4058668091166,10136.786496750758,2023-07-30,Beauty
+Jennifer  Anderson,user654@gmail.com,South,4383.668819459688,,2023-10-17,Beauty
+Tom  Brown,user447@company.com,south,1516.8127194040103,3809.7557975043387,03-24-2023,electronics 
+Jennifer  Anderson,user363@outlook.com,northeast,3055.3196403737056,11854.818048191419,2023-12-30,Clothing
+Sarah    JOHNSON,user528@yahoo.com,South,168.82497198219983,,2023-06-13,CLOTHING
+Mike  Williams,user174@outlook.com,EAST,1426.5925995784644,2665.7424434121326,2023-06-24,Furniture
+Tom  Brown,@gmail.com,South,2724.467832362021,13147.708401032978,2023-07-12,Furniture
+Lisa  Wilson,user1037@company.com,  North  ,944.2548294909508,3941.38202294773,2023-11-04,Furniture
+David  Smith,user932@yahoo.com,South,3032.222393763469,96350.20800507042,2023-07-22,Beauty Products
+Sarah  Martinez,user976@outlook.com,  Central,3023.9211392311145,12653.764174441845,2023-09-04,Furniture
+Tom  Taylor,user54@company.com,North,1222.8199582879108,5837.365030212529,2023-02-24,Beauty Products
+Lisa  Williams,user875@mail.com,North,3755.61310748007,14489.979613875877,2023-05-26,Beauty
+Emma  Martinez,  user398@gmail.com  ,west ,3013.0457816531207,,2023-02-03,CLOTHING
+John  Davis,user1078@gmail.com,  North  ,1176.033938283023,3363.9816785922612,,Food
+Lisa  Davis,user56@mail.com,North,4649.266350197852,12541.109406676138,2023-02-26,Electronics
+John  Brown,user679@gmail.com,EAST,1012.9484141839962,7128.311626679021,2023-11-11,Beauty
+john  Brown,user243@gmail.com,south,0.0,4229.450842913062,2023-09-01,CLOTHING
+john  smith ,user109@gmail.com,West,4752.003357818076,949.3355745238164,2023-04-20,Electronics
+David    JOHNSON,user458@yahoo.com,SOUTH,1421.4927860813282,4850.37811080777,2023-04-04,Beauty
+John    JOHNSON,user649@company.com,  Central,1914.5483801258392,7805.2651909585065,2023-10-12,Clothing
+Mike  Johnson,user327@outlook.com,North,,4408.339983366849,2023-11-24,Electronics
+Mary  Lee,user973@company.com,west ,-301.9215953675508,10117.011522445966,09-01-2023,Clothing
+William  Wilson,user505@mail.com,Central,2398.452723422638,9331.780633123593,2023-05-21,food
+Jennifer  Garcia,  user1114@gmail.com  ,SOUTH,1994.9012112442217,2835.336447591675,2023-01-20,Beauty
+Robert  Garcia,user989@outlook.com,South,2600.760680572165,10381.384776715755,,electronics 
+Emma  Brown,user617@outlook.com,  Central,3692.7938700823443,,2023-09-10,Beauty
+Jane  Martinez,user380@yahoo.com,EAST,3779.686947765004,7131.347407411393,2023-01-16,Beauty
+Robert  Davis,user946@gmail.com,North,4190.25720307029,6740.807674676522,2023-08-05,Clothing
+Sarah  Smith,user634@yahoo.com,North,801.8365530663198,7537.63051561366,,Furniture
+William  Jones,user497@mail.com,North,,8207.477429250204,2023-05-13,Electronics
+Emma  Davis,user1080@outlook.com,  Central,4111.696006342636,9868.87824050333,2023-12-17,Furniture
+john  Davis,  user381@gmail.com  ,west ,,5145.307313778225,2023-01-17,food
+Mike    JOHNSON,user676@,  Central,,-327.48747576440473,2023-11-08,Electronics
+Jane  Anderson,  user970@gmail.com  ,South,1695.5121262631076,6597.099914366828,2023-08-29,Beauty
+Jane  Wilson,user746@yahoo.com,  North  ,2441.998775583404,11175.087680838742,2023-01-17,Furniture
+Robert  Johnson,user566@company.com,North,1256.8195916653888,6323.85764789734,2023-07-21,  FURNITURE
+Lisa  Smith,user765@gmail.com,South,578.6634848117,2331.67926204545,2023-02-05,Electronics
+JANE  Anderson,  user962@gmail.com  ,South,230.48220158681136,14537.621145026265,2023-08-21,electronics 
+Emma  Garcia,user707@gmail.com,West,,12299.327474724456,2023-12-09,Food
+Robert  Garcia,user682@company.com,west ,2910.2484589816067,11058.406576105479,2023-11-14,  FURNITURE
+Emma  Garcia,invalid_email,northeast,3587.7435924168844,4038.0663163289487,2023-04-20,  FURNITURE
+Michael  Lee,user855@outlook.com,North,2252.019542496327,,2023-05-06,Furniture
+Jennifer  Jones,user170@yahoo.com,EAST,4501.338776677213,9871.729433178152,2023-06-20,Clothing
+Jane  Smith,user312@outlook.com,North,4718.156392164509,14705.891996465836,2023-11-09,Beauty Products
+Tom  Williams,user377@,Central,3180.3614695042675,5445.032591236872,2023-01-13,food
+Mary  Brown,user355@outlook.com,North,117.48841833381627,10072.060358070501,2023-12-22,Food
+JANE  Garcia,user1188@outlook.com,North,1231.8212668758192,14238.851651011855,2023-04-04,CLOTHING
+Sarah  Williams,user@,West,4952.14490377856,11947.143209648197,2023-07-29,Beauty
+john  Taylor,user660@gmail.com,West,,6221.164293954674,10/23/2023,electronics 
+William    JOHNSON,user715@yahoo.com,SOUTH,2317.2416520901497,,12-17-2023,Furniture
+David  Brown,  user140@gmail.com  ,South,732.5320833122515,318.2421963600524,2023-05-21,Electronics
+Jennifer  Williams,user900@mail.com,EAST,2799.7115368396753,3585.4500296128344,2023-06-20,Beauty Products
+John  smith ,user350@mail.com,northeast,517.3735434193807,567.0057659971142,2023-12-17,Furniture
+Mike  Brown,user618@gmail.com,East,1471.7449855654966,4097.479286373813,2023-09-11,CLOTHING
+Tom  Garcia,user823@mail.com,  North  ,3577.694813983395,,2023-04-04,Beauty Products
+john  Garcia,user@,Central,3776.600846616921,13819.271120715532,2023-12-29,food
+Mary  Lee,user835@gmail.com,South,79.93286376069317,1061.0613044297706,04-16-2023,Beauty
+Jennifer  Davis,user289@yahoo.com,south,1047.5654711312486,10029.468839954292,2023-10-17,Furniture
+Mary  Anderson,user199@yahoo.com,northeast,1396.3930964545625,14037.82988428316,2023-07-19,CLOTHING
+John  Johnson,user1031@gmail.com,EAST,1057.265573048797,5539.208743719762,2023-10-29,Clothing
+JANE  Anderson,user270@yahoo.com,EAST,3258.1199209439105,,2023-09-28,electronics 
+Mary  Garcia,user282@company.com,northeast,2560.05799909832,9382.015258332387,2023-10-10,CLOTHING
+Jennifer  Davis,user711@outlook.com,East,2366.503289266315,-847.5198381160777,2023-12-13,  FURNITURE
+Tom  Johnson,user10@,west ,1301.3522978780763,13655.18093201899,2023-01-11,electronics 
+Michael  Smith,user147@yahoo.com,West,2360.1309483778214,4710.992389048117,2023-05-28,  FURNITURE
+Jennifer  Martinez,user643@gmail.com,  Central,1382.3497764085644,1151.1959492774292,2023-10-06,  FURNITURE
+Mary  Garcia,  user1156@gmail.com  ,SOUTH,1257.7767466447376,1979.6811346884701,2023-03-03,Electronics
+John  Brown,user762@outlook.com,East,2221.3051262179715,4877.236607598379,2023-02-02,electronics 
+JANE  Taylor,user543@company.com,  Central,1162.0541183267449,13340.767496164108,2023-06-28,Beauty Products
+Mary  smith ,user680@,North,3399.390942358245,10174.744268456336,2023-11-12,Food
+William  Anderson,  user163@gmail.com  ,EAST,625.9745015642545,1659.440561162569,2023-06-13,  FURNITURE
+JANE  Martinez,user382@company.com,west ,3664.7334881713773,12495.928971151976,,Electronics
+Sarah  Jones,  user964@gmail.com  ,North,633.9637939589047,1984.3172565132102,08-23-2023,food
+Sarah  Martinez,user126@company.com,  Central,3513.540770192407,1674.1901471890676,2023-05-07,Electronics
+Mary  Taylor,user984@gmail.com,  North  ,4568.363962018915,13682.495620219483,2023-09-12,  FURNITURE
+JANE  Davis,user331@company.com,EAST,871.210070635392,9712.73624118346,2023-11-28,Food
+Mike  Martinez,user361@company.com,south,2787.904256738939,1607.367732235238,2023-12-28,Beauty
+JANE  Brown,user739@company.com,North,451.76291109538687,8893.544527381186,2023-01-10,CLOTHING
+Tom  Brown,user424@outlook.com,Central,4988.859475600493,10940.292765729126,2023-03-01,Food
+Emma  Jones,user1140@yahoo.com,  North  ,1712.425260844614,4339.228200162418,2023-02-15,Beauty Products
+john  Taylor,user944@outlook.com,south,,7722.700098633583,2023-08-03,Furniture
+Mike  Smith,user358@gmail.com,North,2724.4820634694233,14450.102550377258,2023-12-25,CLOTHING
+Tom  Smith,  user135@gmail.com  ,south,299.2301584982986,3227.7788816459674,2023-05-16,CLOTHING
+Robert  Davis,user917@outlook.com,East,650.4498401273939,9924.425070454776,07-07-2023,electronics 
+Tom  Davis,user275@outlook.com,EAST,1834.3488004506917,3762.696946636362,2023-10-03,  FURNITURE
+Mike  Williams,user533@yahoo.com,North,2477.52216996829,1340.5391049544187,06/18/2023,electronics 
+Tom  Davis,user1046@gmail.com,Central,3335.5265561956658,4713.051101773951,2023-11-13,electronics 
+William  smith ,user999@mail.com,  Central,3260.980619118954,8305.28911595244,2023-09-27,Beauty Products
+David  Johnson,user158@company.com,West,2068.353119763525,6847.962070191124,,food
+Jennifer    JOHNSON,user1065@gmail.com,South,4325.023209464923,1149.8640972376786,2023-12-02,Electronics
+Emma  Williams,user1110@outlook.com,SOUTH,814.8781084530689,14214.872798630735,2023-01-16,food
+John    JOHNSON,user783@gmail.com,North,4446.547180823455,10442.56164424593,2023-02-23,Electronics
+Robert  Williams,user1175@company.com,SOUTH,2903.8977002581432,14496.763313016725,2023-03-22,Clothing
+Mary  Anderson,user494@gmail.com,Central,1172.5244953322463,70974.07425449099,05-10-2023,Food
+JANE  Lee,user994@mail.com,West,,,2023-09-22,Clothing
+JANE  Brown,user847@company.com,North,68.99387026361444,8329.590310876742,2023-04-28,food
+Robert  Brown,user96@company.com,south,1284.8181112514999,6377.383136337134,04-07-2023,  FURNITURE
+Tom  Martinez,user901@outlook.com,North,1733.021710996466,4620.12780499114,2023-06-21,Furniture
+Mary  smith ,user680@,North,3399.390942358245,10174.744268456336,2023-11-12,Food
+Michael  Martinez,user433@gmail.com,North,3028.943333029964,7122.694732165519,2023-03-10,electronics 
+Sarah  Lee,user156@mail.com,North,211.6623508832546,9882.784265754819,2023-06-06,Beauty Products
+Mary    JOHNSON,user907@mail.com,  North  ,639.5773525897455,12853.285324910337,2023-06-27,electronics 
+Robert  Brown,user1165@mail.com,Central,3695.5422143644105,7610.644188251523,2023-03-12,food
+JANE  Davis,user298@outlook.com,EAST,3277.8606563141707,13397.789499884973,2023-10-26,Food
+Mary  smith ,user1055@company.com,North,3474.0145649667097,10887.438547111804,2023-11-22,  FURNITURE
+Emma  Jones,user422@company.com,Central,2554.361688881814,12573.713266505882,2023-02-27,Beauty Products
+Jennifer  Anderson,user947@yahoo.com,south,2400.1065799160738,4827.161697917327,2023-08-06,Food
+Mike    JOHNSON,user1153@gmail.com,North,1891.6156606704265,11198.493841147565,2023-02-28,Clothing
+Emma  Martinez,user435@outlook.com,East,1521.939579976938,1858.2897966286855,2023-03-12,food
+Mike    JOHNSON,user1035@gmail.com,SOUTH,1233.1219465964195,9597.328722691635,2023-11-02,Electronics
+Mary  Brown,user296@mail.com,south,2381.202790923947,,2023-10-24,Electronics
+Jane  smith ,user948@company.com,south,4268.451336448286,7519.434029475732,2023-08-07,Beauty Products
+John  Anderson,user428@mail.com,Central,3101.3194779907567,4770.812661712112,03-05-2023,electronics 
+Tom  Johnson,user1145@outlook.com,south,-372.1838694785764,13948.172734446083,2023-02-20,Furniture
+john  Smith,user636@outlook.com,  North  ,953.1673012298257,10846.244565733856,2023-09-29,Electronics
+Michael  Brown,user1100@company.com,EAST,2462.6612003489977,7333.914840211686,2023-01-06,CLOTHING
+William  Garcia,  user582@gmail.com  ,EAST,,9993.782198207275,06-08-2023,CLOTHING
+Lisa  Davis,user938@gmail.com,SOUTH,470.58313495285876,822.1170638897526,2023-07-28,CLOTHING
+Sarah  Wilson,user178@company.com,south,823.6043622713922,,2023-06-28,Beauty Products
+Tom  Williams,user990@company.com,Central,2597.9738590960606,5257.0166524496735,2023-09-18,Beauty Products
+Mike  Taylor,user665@gmail.com,East,4314.019328172812,14448.074120264582,2023-10-28,Electronics
+Lisa  Williams,user1007@mail.com,EAST,1084.7333350603153,8828.096236872609,05-10-2023,Clothing
+William  Smith,user294@yahoo.com,North,2641.822708405428,3757.2714918300635,2023-10-22,  FURNITURE
+Jane  Williams,user936@gmail.com,South,4035.613266933865,8014.895597611984,2023-07-26,Food
+Mary  Wilson,user710@gmail.com,Central,2997.0635322765197,187.38444551870342,2023-12-12,Furniture
+Jennifer    JOHNSON,user409@yahoo.com,West,153.62388324232967,4856.456937014208,2023-02-14,Beauty Products
+Sarah  Johnson,user1057@outlook.com,South,1588.0408751416649,2950.032828457216,2023-11-24,Food
+JANE  Martinez,user88@gmail.com,North,1270.960148236762,9867.098580507078,2023-03-30,Food
+Mary  Taylor,user1033@outlook.com,North,3231.748196725643,-933.014423405336,2023-10-31,CLOTHING
+Lisa  Williams,user774@outlook.com,East,,9730.840170642474,2023-02-14,Furniture
+Robert  Garcia,user591@outlook.com,North,161.69433294146882,14878.293707708091,2023-08-15,Food
+Robert  Anderson,user1061@gmail.com,EAST,4328.613018957068,1787.7193206638183,2023-11-28,Beauty Products
+William    JOHNSON,user941@mail.com,  Central,2812.947360257682,5795.336068215922,2023-07-31,  FURNITURE
+Mike  Taylor,user1096@,North,2863.738173935991,9823.770026710057,2023-01-02,electronics 
+Mike  Jones,user290@outlook.com,  Central,3460.983886053737,9503.643715594299,2023-10-18,Beauty Products
+John  Taylor,  user285@gmail.com  ,West,2085.392855553981,7077.678812700138,2023-10-13,Electronics
+JANE  Taylor,user861@,West,4249.93528331101,8077.65869912087,2023-05-12,Beauty Products
+Lisa  Anderson,user968@company.com,South,3102.7279028515413,8698.254273862969,2023-08-27,Clothing
+William  Williams,user266@yahoo.com,south,1270.2735329080158,13684.744940290328,2023-09-24,Furniture
+Robert  Lee,user59@company.com,North,3759.658729605003,12887.281185557744,2023-03-01,Furniture
+Jennifer  Garcia,user1077@mail.com,  North  ,3911.238030848215,9428.861719606997,2023-12-14,Food
+john  Johnson,user1018@,west ,0.0,12458.4901694663,2023-10-16,Beauty Products
+john  Jones,user798@outlook.com,  North  ,3686.807422811877,6944.255551575058,2023-03-10,Furniture
+Jane  Wilson,user746@yahoo.com,  North  ,2441.998775583404,11175.087680838742,2023-01-17,Furniture
+Mary  Johnson,user713@yahoo.com,North,4480.530189799174,12401.491031114523,2023-12-15,food
+David  Smith,user411@company.com,North,3844.3102152970546,2759.9448601617205,2023-02-16,Electronics
+Mary    JOHNSON,user609@outlook.com,  North  ,4324.225479818425,6429.433301838036,02-09-2023,Beauty Products
+john  Williams,user529@yahoo.com,south,159.98148602662303,5902.576733157332,2023-06-14,CLOTHING
+Jane  Lee,user985@mail.com,EAST,,12330.519526902279,13-09-2023,Beauty Products
+Mike  Smith,user66@mail.com,northeast,3284.248317469469,5281.957805428419,2023-03-08,electronics 
+Tom  Williams,test@,North,925.6399065787205,1989.3468069887247,2023-01-03,CLOTHING
+Mike  Smith,user344@company.com,North,1662.8261308138995,,2023-12-11,Clothing
+Jane  smith ,  user745@gmail.com  ,south,236.60373832852133,10423.888572680118,2023-01-16,Electronics
+Jane  Smith,user816@company.com,Central,3459.6119927704362,5234.489276331879,2023-03-28,Beauty
+Mary  Taylor,user1058@gmail.com,South,2534.6297554026164,11836.384921002737,2023-11-25,food
+Mary  Lee,user479@gmail.com,northeast,4111.41354317736,13981.722821409383,2023-04-25,Electronics
+Emma  Smith,user666@mail.com,East,2254.7771294736444,1292.9446976815875,10-29-2023,Food
+Mike  Smith,user83@mail.com,west ,355.95188041165204,,2023-03-25,electronics 
+John  Jones,user129@company.com,northeast,903.9931908844923,1154.792396566499,2023-05-10,food
+Tom  Brown,user704@mail.com,North,4405.577402298722,8945.363918099676,2023-12-06,Furniture
+Jane  Lee,user427@yahoo.com,  Central,2103.3869948306924,11369.020445006381,04-03-2023,Food
+Tom  Wilson,user171@gmail.com,North,574.0778751549901,3517.963182100292,2023-06-21,food
+Tom  Jones,user534@gmail.com,SOUTH,529.9800712788525,5638.732070785263,2023-06-19,Electronics
+Lisa  Jones,user260@yahoo.com,North,3682.831616159254,1132.685818270593,2023-09-18,electronics 
+Jane  Brown,user605@company.com,south,-246.14202596023108,14116.283797076154,29-08-2023,food
+JANE  smith ,user922@,northeast,872.9638852310181,12042.937964714225,2023-07-12,Beauty Products
+JANE  Williams,invalid_email,  North  ,2041.7466010762148,5813.868726368133,2023-10-02,Beauty
+JANE  Martinez,user631@company.com,west ,4675.9922095418015,1047.6614020291806,2023-09-24,Furniture
+JANE  Anderson,user332@outlook.com,North,1845.6303219758026,14744.615756045765,2023-11-29,Electronics
+Tom  Martinez,  user138@gmail.com  ,Central,1130.386369833961,3607.210602285528,2023-05-19,Clothing
+Robert  Anderson,@gmail.com,North,0.0,2704.2963194621525,2023-10-20,Beauty Products
+John  Wilson,user@,North,1250.594169085705,665.8419167871373,2023-11-09,electronics 
+Jane  Johnson,user503@,SOUTH,4423.645405432442,5128.407981123281,2023-05-19,food
+David  Wilson,user141@outlook.com,North,4493.83065422314,11408.754794625056,2023-05-22,Furniture
+William  Smith,user621@outlook.com,SOUTH,-432.56143014480296,7413.073488893838,2023-09-14,Furniture
+Robert  Wilson,user892@outlook.com,south,3860.2457831425813,6535.586114072849,2023-06-12,Furniture
+William    JOHNSON,user486@yahoo.com,East,122.10741601883055,5751.322536740414,2023-05-02,Beauty Products
+JANE  Garcia,user139@mail.com,west ,,13731.040754953483,2023-05-20,Electronics
+John  Jones,  user471@gmail.com  ,south,2856.1193414352033,9202.803173503822,04/17/2023,CLOTHING
+Mary  Jones,user958@outlook.com,  North  ,4236.053378038919,94377.0953863207,2023-08-17,Electronics
+Jane  Lee,user224@mail.com,East,167.353380540366,2239.9585332253623,2023-08-13,Clothing
+Sarah  Taylor,user814@company.com,East,4635.2259707599205,12880.685772211838,2023-03-26,electronics 
+David  Davis,user274@mail.com,North,3299.1100039545977,1317.0284965086742,2023-10-02,Furniture
+Michael  Martinez,user323@mail.com,west ,187.8685920643183,,2023-11-20,Beauty
+Mike    JOHNSON,user908@company.com,west ,,7226.426645914541,2023-06-28,Clothing
+john  Taylor,@gmail.com,EAST,2654.165365595133,1657.9866848396885,10-03-2023,food
+Jane  Martinez,user788@outlook.com,northeast,3519.630056839096,12065.253695435329,2023-02-28,Food
+Tom  Garcia,user430@yahoo.com,SOUTH,4705.494566753043,,2023-03-07,Clothing
+Emma  Martinez,  user650@gmail.com  ,West,3950.4521612751114,11269.252837377824,2023-10-13,Beauty Products
+Lisa  Smith,user584@gmail.com,East,501.9785725961176,13691.892811612814,2023-08-08,food
+Mary  Smith,user480@mail.com,Central,1037.0874089047484,12067.240623327694,,Clothing
+Tom  smith ,user371@yahoo.com,northeast,2345.880536152016,6470.373644859709,2023-01-07,food
+William  Williams,user700@outlook.com,EAST,4880.105151817217,485.8514467173287,2023-12-02,Furniture
+Jane  Jones,user825@company.com,west ,941.7853062764652,,2023-04-06,Electronics
+Jane  Martinez,user858@outlook.com,North,1531.1984212902498,7949.57577415116,2023-05-09,  FURNITURE
+Michael  Wilson,user1103@company.com,North,2759.1584833676875,7578.840153634824,2023-01-09,Beauty
+Lisa  Williams,user561@gmail.com,South,4958.087240345563,2606.725028716529,07-16-2023,Furniture
+Jane  Williams,user953@company.com,North,2614.151635311685,2290.5228280067004,2023-08-12,CLOTHING
+Emma  Smith,user538@yahoo.com,North,3919.0811623635736,2537.8856822640705,2023-06-23,Beauty
+john    JOHNSON,user975@yahoo.com,North,2844.9672965861996,5355.097690529047,,Electronics
+Sarah  Smith,user551@mail.com,North,4788.124969420211,6451.835989311046,2023-07-06,Furniture
+Jane  Anderson,user670@yahoo.com,  North  ,1482.7324300926307,4262.243344875275,2023-11-02,Beauty Products
+John  Smith,user321@mail.com,North,117.72795306537147,10117.989187878686,2023-11-18,CLOTHING
+Robert  Wilson,test@,South,4563.04309071824,10648.319644525922,2023-09-19,CLOTHING
+Tom    JOHNSON,user720@mail.com,northeast,2204.5482842999413,5161.420015345848,2023-12-22,Food
+David  Johnson,user1167@mail.com,North,1962.1241404704488,14231.534817568243,2023-03-14,Furniture
+Robert  Davis,user532@yahoo.com,west ,4817.63718397208,4477.53761274948,17-06-2023,Furniture
+Mary  Smith,invalid_email,SOUTH,3879.086072231192,6581.717455669328,2023-02-09,CLOTHING
+john  Martinez,user30@outlook.com,West,3095.5055837479495,1682.5860310679975,2023-01-31,Furniture
+JANE  smith ,  user242@gmail.com  ,EAST,1012.5158399368586,348.40610393453323,,Beauty
+Sarah  Williams,  user869@gmail.com  ,North,1967.9589959176953,,2023-05-20,Furniture
+John  Williams,user136@company.com,East,184.8875591565348,,2023-05-17,Electronics
+Robert  Brown,user310@mail.com,  North  ,759.807081553918,205.66801033812771,2023-11-07,CLOTHING
+Emma  Williams,user1067@outlook.com,  North  ,2114.9631809297252,4311.7436720632695,2023-12-04,CLOTHING
+JANE  Taylor,user842@outlook.com,west ,2696.068134823728,2554.49035160782,2023-04-23,Clothing
+Sarah  Garcia,user1187@gmail.com,North,671.9352874409542,1886.8356980142391,,Furniture
+Michael  Wilson,  user379@gmail.com  ,North,2884.5821229221438,11973.237397115246,2023-01-15,Clothing
+JANE  Martinez,user88@gmail.com,North,1270.960148236762,9867.098580507078,2023-03-30,Food
+Mike  Taylor,user481@yahoo.com,EAST,1797.859300245028,7850.899655085896,2023-04-27,Furniture
+Tom  smith ,user3@yahoo.com,south,2875.8432133554074,9570.916779736595,2023-01-04,electronics 
+John  Lee,user111@gmail.com,  Central,863.8073689404497,360.7233884120901,2023-04-22,Food
+Jennifer  Jones,user1128@company.com,North,,,2023-02-03,Clothing
+Michael  Lee,user117@gmail.com,west ,3513.4650498406068,9422.183702827651,2023-04-28,Food
+Sarah  Davis,user588@yahoo.com,SOUTH,3147.1254656936953,10383.548952004548,2023-08-12,Beauty Products
+Tom  Wilson,user937@yahoo.com,  North  ,,12201.475850661998,,  FURNITURE
+john  Garcia,user848@yahoo.com,west ,2936.482726091703,4807.443753545988,2023-04-29,food
+William  Davis,user376@yahoo.com,west ,3488.5361754103683,7751.416214452373,2023-01-12,Furniture
+Lisa  Smith,user552@company.com,North,742.9375147727262,,2023-07-07,Furniture
+Lisa  Wilson,user872@mail.com,East,972.7780340271742,9004.43654489366,2023-05-23,Beauty Products
+Sarah    JOHNSON,user314@mail.com,SOUTH,1292.8465131425803,768.4223086529835,2023-11-11,Beauty
+Lisa  Wilson,user1037@company.com,  North  ,944.2548294909508,3941.38202294773,2023-11-04,Furniture
+Michael  Jones,user319@yahoo.com,North,4647.85477173555,7851.456211509979,2023-11-16,electronics 
+Michael  Davis,user1091@outlook.com,EAST,984.5304374785501,3702.2911614472555,2023-12-28,electronics 
+Sarah  Garcia,user732@yahoo.com,Central,411.36778485315523,3950.050453268514,2023-01-03,food
+David  Wilson,user5@gmail.com,  North  ,1132.613511601737,6196.82055313148,2023-01-06,Furniture
+Jane  Davis,user100@mail.com,North,1510.6081288583314,3888.461498735065,2023-04-11,food
+William  Davis,user723@mail.com,North,2122.540959472037,4594.7674003041175,2023-12-25,electronics 
+JANE  Williams,user579@outlook.com,SOUTH,3016.531470681624,12031.960050880016,2023-08-03,electronics 
+Robert  Williams,user813@mail.com,Central,1602.8304675479233,357.5918669741118,25-03-2023,Electronics
+Tom  Garcia,user911@outlook.com,SOUTH,4190.8279092664725,3167.7209304223306,2023-07-01,Beauty
+Mike    JOHNSON,  user925@gmail.com  ,West,3651.774131613459,662.989148275627,2023-07-15,electronics 
+Michael  Davis,user977@gmail.com,  North  ,2610.1866670829704,13173.36944638769,2023-09-05,Food
+Robert    JOHNSON,user693@company.com,North,4319.357711637847,7833.423234320481,2023-11-25,Furniture
+Michael  Brown,user1186@mail.com,North,3120.162502357546,685.4499827453176,2023-04-02,  FURNITURE
+Lisa  Anderson,user227@gmail.com,west ,1195.8023081382257,4657.832717596647,2023-08-16,Furniture
+Sarah    JOHNSON,user527@gmail.com,West,2473.7381763585618,1368.640184685624,06-12-2023,Furniture
+Mary  Anderson,user598@outlook.com,East,1033.2906556421585,13789.334841583348,2023-08-22,Beauty Products
+Emma  smith ,user1168@gmail.com,south,,5181.200566614904,2023-03-15,Furniture
+Tom  Taylor,user1030@,Central,1966.7545489905244,13874.964813333389,2023-10-28,Furniture
+Mike  Smith,user66@mail.com,northeast,3284.248317469469,5281.957805428419,2023-03-08,electronics 
+William  Johnson,user777@outlook.com,North,2408.806030619575,12895.300031090745,2023-02-17,CLOTHING
+Lisa  Williams,user67@mail.com,south,1621.8710162750629,1072.623687740312,2023-03-09,Beauty
+William  Smith,user429@,South,2304.1465206290077,1624.7494750575408,2023-03-06,Furniture
+Jennifer  Martinez,user211@mail.com,south,-204.2708848144507,,2023-07-31,CLOTHING
+Mary  Garcia,user12@mail.com,North,1720.5276120907458,9968.536911739777,2023-01-13,CLOTHING
+john  Brown,user578@company.com,North,1620.6621132314083,-433.5186599946096,2023-08-02,Furniture
+Jane  Jones,user846@mail.com,North,3811.1271092205225,5389.727465430075,2023-04-27,Furniture
+Tom  smith ,user299@,East,3838.5486510973014,7686.453686882779,2023-10-27,Beauty
+john  smith ,user905@company.com,East,4146.992214167296,1335.4272627777693,2023-06-25,Beauty Products
+Mary  Davis,user864@gmail.com,Central,,8516.137407089656,05-15-2023,Electronics
+Michael  Taylor,user1148@yahoo.com,  Central,444.0451311129029,753.8282166942797,2023-02-23,Clothing
+Tom  Smith,user759@yahoo.com,South,976.2651385319836,13454.225075426526,2023-01-30,Food
+Jane  Garcia,user778@yahoo.com,North,4305.244459495402,7895.054212009141,2023-02-18,Beauty Products
+Lisa  Jones,user260@yahoo.com,North,3682.831616159254,1132.685818270593,2023-09-18,electronics 
+William  Smith,user461@mail.com,North,926.9099399519965,5903.78878658659,2023-04-07,Furniture
+John  Lee,user793@,North,482.860183909433,9189.645847320498,03/05/2023,Furniture
+john  Garcia,user1137@gmail.com,SOUTH,1953.3532778460194,6567.328140324892,2023-02-12,Food
+Jennifer  Taylor,user1195@company.com,  Central,,3307.13292546421,2023-04-11,food
+Jane  Jones,user846@mail.com,North,3811.1271092205225,5389.727465430075,2023-04-27,Furniture
+Jane  Anderson,user644@outlook.com,North,3927.7667389794,14204.318734397246,2023-10-07,Beauty Products
+Robert  Jones,user1107@company.com,  North  ,2054.5945075121326,,2023-01-13,Food
+Jennifer  Davis,user273@gmail.com,North,2015.1112029269968,7436.269025648609,2023-10-01,  FURNITURE
+JANE  Anderson,user731@gmail.com,Central,1573.128926279727,7896.9651145737225,2023-01-02,Food
+john  smith ,  user362@gmail.com  ,North,1951.0110600359471,14416.358314494808,2023-12-29,Food
+Robert  Davis,user237@yahoo.com,South,2852.764327975452,5915.40365347028,2023-08-26,Beauty
+JANE  smith ,user1172@mail.com,northeast,83.64291550125333,8856.502780885661,,Beauty
+Mike  Lee,user523@gmail.com,EAST,2795.9224262476537,,2023-06-08,Food
+Lisa  Taylor,user2@yahoo.com,North,3325.2529351644857,2824.681448647599,2023-01-03,food
+Michael    JOHNSON,user6@outlook.com,South,4520.794355230424,2722.7688501128937,2023-01-07,Furniture
+Tom  Brown,user370@yahoo.com,North,4978.066057428905,763.1846852149529,2023-01-06,food
+Lisa  smith ,user311@mail.com,SOUTH,1170.0485285157717,12886.269982897149,2023-11-08,Beauty Products
+Robert  Taylor,user1099@gmail.com,Central,4474.970877816453,2107.7342504505204,2023-01-05,electronics 
+Michael  Jones,user462@gmail.com,EAST,3036.504271249572,12060.191339506722,2023-04-08,CLOTHING
+Jane  Brown,user581@gmail.com,Central,81.99857105906723,995.6174855680978,2023-08-05,Food
+john  Garcia,user724@outlook.com,SOUTH,571.7561654830264,7294.8901583260695,,Furniture
+Jane  Johnson,  user1005@gmail.com  ,North,1539.7832821765273,240.35585398943533,2023-10-03,  FURNITURE
+Jennifer  Lee,user215@outlook.com,East,4441.2406202573075,5736.902546762366,2023-08-04,electronics 
+Jennifer  Jones,user493@company.com,North,1452.6521410110352,2471.4703515080646,2023-05-09,food
+David  Jones,email,northeast,1228.8259356451968,8354.2943595792,2023-01-28,electronics 
+Emma  Brown,user1073@mail.com,East,2373.5638678468276,-303.1739670693961,2023-12-10,Beauty Products
+john  Smith,user1149@mail.com,  North  ,4323.986310057453,6722.751671869087,2023-02-24,Beauty Products
+Robert  Brown,user482@yahoo.com,SOUTH,387.1396723814366,5662.962099374292,2023-04-28,Beauty
+Michael  Wilson,user1022@yahoo.com,Central,3769.545421779948,6881.351042388264,2023-10-20,Beauty Products
+Sarah    JOHNSON,user554@yahoo.com,East,2043.5604494968122,14266.096226868809,2023-07-09,Furniture
+Mike  Taylor,user553@outlook.com,East,2325.2407570594,,2023-07-08,Food
+Mike  Johnson,  user930@gmail.com  ,west ,,13559.706497188306,2023-07-20,Beauty Products
+Emma  Williams,user610@yahoo.com,  North  ,-356.1679516952564,88746.42361529774,2023-09-03,Electronics
+John  Smith,user354@gmail.com,west ,635.1821803408885,2073.812779494706,2023-12-21,Beauty
+Jennifer  Anderson,user1121@company.com,EAST,169.00412496386718,1700.4734489997059,2023-01-27,Beauty Products
+Mary  Wilson,user624@company.com,East,4302.603200352237,,2023-09-17,Beauty Products
+Sarah  Davis,  user256@gmail.com  ,North,2786.1737217662367,4110.927118152249,2023-09-14,electronics 
+Emma  Lee,user291@outlook.com,North,,1731.2872544280103,2023-10-19,Furniture
+john  Williams,user25@mail.com,south,248.29263930093768,9821.891737057758,2023-01-26,Beauty Products
+Tom  Johnson,  user336@gmail.com  ,SOUTH,3587.8582258350784,5190.951149894966,,Beauty
+Robert  Brown,user513@,northeast,2648.254934292899,14723.179231338176,2023-05-29,Electronics
+JANE  Martinez,user47@,South,3878.236186522136,1690.0061046250787,2023-02-17,electronics 
+Robert  Williams,user318@,North,958.0893856936351,6065.313739913477,15-11-2023,CLOTHING
+Mary  Anderson,user106@yahoo.com,East,4121.348513986624,,2023-04-17,Beauty
+William  Wilson,user915@mail.com,west ,-44.219050597350474,1683.5498224009834,2023-07-05,CLOTHING
+Jane  Jones,user55@gmail.com,EAST,4289.642343674739,12335.022128333174,2023-02-25,Food
+David  Brown,user596@company.com,west ,2882.008670424921,6699.970060144198,2023-08-20,Clothing
+Mary  Jones,user213@yahoo.com,West,645.9185150059906,1592.3094628508272,2023-08-02,electronics 
+JANE  Martinez,user120@yahoo.com,  Central,4141.427817247748,,2023-05-01,Furniture
+john  Lee,user889@,North,4291.973853142383,6302.645435310886,2023-06-09,CLOTHING
+Mary  Johnson,user541@yahoo.com,North,1658.3678323128745,5573.373677631472,2023-06-26,Electronics
+Emma  Jones,user594@yahoo.com,west ,2176.883148607982,10936.300209741266,2023-08-18,Beauty
+Jennifer  smith ,user72@yahoo.com,Central,2305.3148243643955,11301.73935177212,2023-03-14,Furniture
+Robert  Lee,user410@outlook.com,  Central,4624.333193760834,4298.780520907738,2023-02-15,food
+Jane  Lee,user993@mail.com,South,3489.845979918462,4267.140462542003,2023-09-21,Furniture
+John  Lee,user1117@outlook.com,North,4691.316910791616,13547.754851314774,2023-01-23,Beauty Products
+John  smith ,user811@company.com,northeast,4624.161294786131,623.8391815226712,2023-03-23,  FURNITURE
+David  Lee,user432@company.com,North,943.5652305424968,12757.020005935474,2023-03-09,Furniture
+Jennifer  Taylor,user935@gmail.com,northeast,3653.6606760911773,,2023-07-25,food
+Emma  Taylor,user45@company.com,West,1116.7287563943776,13169.200672287676,2023-02-15,food
+Jane  smith ,user809@yahoo.com,North,,,2023-03-21,Beauty
+Lisa  Davis,user629@company.com,North,4661.904969721785,2245.6480364053496,2023-09-22,CLOTHING
+Emma  Martinez,user1048@company.com,  Central,4334.5775394690845,4203.9055642281455,2023-11-15,Food
+Jane  Martinez,user535@gmail.com,SOUTH,3997.694524217605,11765.561852437828,2023-06-20,  FURNITURE
+Jennifer  smith ,user940@,Central,3762.270724921919,8286.486323098889,2023-07-30,Furniture
+Jennifer  Anderson,user325@company.com,  North  ,2763.318753503709,3093.5789613142842,2023-11-22,Furniture
+Mike  Davis,user1197@outlook.com,North,3597.2011798521535,14892.287699039733,04-13-2023,Food
+Jane  smith ,  user745@gmail.com  ,south,236.60373832852133,10423.888572680118,2023-01-16,Electronics
+Mike  Martinez,user316@outlook.com,West,4254.75971081739,5594.004816515605,2023-11-13,Furniture
+Michael  smith ,user874@yahoo.com,northeast,3002.3480753970166,13988.723586731727,2023-05-25,Beauty Products
+Mike  Davis,user949@yahoo.com,northeast,109.4149849997786,4654.162602859134,2023-08-08,  FURNITURE
+Michael  Smith,user465@outlook.com,EAST,3377.6409021062636,2269.8668359108087,2023-04-11,Beauty Products
+Mike    JOHNSON,user602@mail.com,west ,2161.1737488472127,7888.370865607256,,Beauty Products
+Jane  Anderson,user780@yahoo.com,  Central,2583.313260018929,3989.3230338841367,2023-02-20,Clothing
+Jane  Taylor,user1094@yahoo.com,North,3928.332437810149,5410.218439568573,2023-12-31,CLOTHING
+John  smith ,@gmail.com,North,,14529.445044456077,2023-07-28,food
+Robert  Taylor,user60@company.com,SOUTH,483.365886937514,6607.691485921418,2023-03-02,  FURNITURE
+Robert  Brown,user92@company.com,South,,-595.8660156670345,2023-04-03,Electronics
+William  Garcia,user1139@gmail.com,Central,-116.92788529492412,9038.298241986344,2023-02-14,Beauty
+David  Williams,user194@yahoo.com,East,4579.550625960251,5307.8897374240305,2023-07-14,Beauty Products
+JANE  Smith,user280@company.com,South,886.8558032765955,2027.7711928038432,10-08-2023,Clothing
+Sarah  Martinez,user@,EAST,4477.301723810111,11492.067130015512,2023-12-26,Furniture
+Emma  Jones,user519@mail.com,EAST,1266.9448403423314,3909.426727644035,2023-06-04,electronics 
+Tom    JOHNSON,user879@gmail.com,North,4037.73098291268,13980.01166588715,2023-05-30,Food
+JANE  Garcia,user567@gmail.com,South,2385.112195716273,13036.225829106786,2023-07-22,Furniture
+Mary  Williams,user182@company.com,West,4844.939297593068,11998.481988145926,2023-07-02,electronics 
+Mary  Smith,user110@gmail.com,  North  ,3682.7214974725794,6009.199558356313,2023-04-21,Clothing
+Mary  smith ,user808@yahoo.com,Central,4592.354025626945,4438.8271794497,2023-03-20,Electronics
+Sarah  Wilson,user818@mail.com,  North  ,2158.6877213687194,8491.149387963927,2023-03-30,Furniture
+Jane  Jones,user204@,SOUTH,1093.8868270199011,204.93942789971373,07/24/2023,electronics 
+Lisa  Anderson,user803@outlook.com,  Central,4907.225008086821,3352.270661844257,2023-03-15,CLOTHING
+David  Lee,user924@yahoo.com,EAST,,10240.445936274655,2023-07-14,CLOTHING
+Lisa  Jones,user736@gmail.com,  Central,584.7433395833174,641.4771499120126,2023-01-07,electronics 
+john  Smith,user714@mail.com,west ,3261.2982137803397,5705.817737581747,12/16/2023,food
+Emma  Johnson,user628@gmail.com,North,,584.0502906834579,2023-09-21,CLOTHING
+Robert    JOHNSON,user651@mail.com,south,2456.5595878191707,8928.152839728435,2023-10-14,Furniture
+Mary  Lee,user183@gmail.com,south,4792.684144151197,11732.419632157267,03-07-2023,Furniture
+Mary  Johnson,user137@outlook.com,northeast,,11641.124039298036,2023-05-18,food
+Sarah  Brown,user718@mail.com,North,3320.952721970006,13119.540887256222,2023-12-20,electronics 
+Michael  Williams,user80@,East,2727.9643496919293,6029.609161073282,2023-03-22,Beauty
+John  Martinez,user906@yahoo.com,SOUTH,3547.690438521378,5110.990606764872,2023-06-26,Beauty
+JANE  Lee,user545@yahoo.com,  North  ,945.4149118255467,4235.0897930456495,,CLOTHING
+Mary  Smith,user480@mail.com,Central,1037.0874089047484,12067.240623327694,,Clothing
+David  Martinez,user165@company.com,south,430.17508915638655,2206.614957823469,2023-06-15,Furniture
+David  Martinez,user248@gmail.com,northeast,522.0365603013676,6160.928853722878,09/06/2023,CLOTHING
+JANE  Williams,user307@mail.com,South,3035.5930946085878,13202.956546427213,2023-11-04,Furniture
+Sarah  Smith,user873@outlook.com,northeast,2751.195045624478,7285.155932026166,2023-05-24,Food
+David  Smith,user1134@company.com,North,3356.6160911779193,7154.180510551327,2023-02-09,Clothing
+john  smith ,user334@yahoo.com,South,1737.7449286060137,3940.8994742394702,2023-12-01,Furniture
+Robert  smith ,user97@yahoo.com,Central,2041.910983531593,14071.155763187222,2023-04-08,CLOTHING
+Mary  Wilson,user560@company.com,North,2198.5582716007357,1506.5223909675015,2023-07-15,Clothing
+David  Davis,user1092@gmail.com,SOUTH,3049.189235138441,-263.9344029266508,2023-12-29,Electronics
+Robert  Anderson,user967@gmail.com,North,547.7855238130495,1774.5521349016844,2023-08-26,Beauty
+Mary  Johnson,user865@gmail.com,East,3721.0550728868498,11632.526800680735,05-16-2023,Clothing
+David  Williams,user785@mail.com,west ,4398.15852207256,5340.476287586243,2023-02-25,Food
+john  Martinez,test@,EAST,193.27436787966695,11715.3377450494,2023-02-13,food
+Emma  Martinez,user1157@mail.com,SOUTH,4792.7836930322555,9659.537250526575,04-03-2023,food
+Tom  smith ,user302@outlook.com,North,673.4782220778234,11015.92921868194,2023-10-30,Beauty Products
+David  Jones,user1049@yahoo.com,North,4427.499968457873,236.56669773886563,2023-11-16,CLOTHING
+Michael  Davis,user388@outlook.com,South,4819.225739997922,14677.129034390991,2023-01-24,food
+john  Wilson,user235@gmail.com,west ,1276.973125705697,9560.452978754382,2023-08-24,Electronics
+Tom  Wilson,user979@mail.com,West,2435.985831895816,5597.915428600571,2023-09-07,Clothing
+Tom  Williams,user812@gmail.com,North,,1435.8182454116172,2023-03-24,Furniture
+Sarah  Johnson,user305@company.com,south,0.0,6225.796446064751,02-11-2023,Beauty Products
+Sarah  Brown,user881@yahoo.com,SOUTH,2701.3907779084934,13785.970803602506,2023-06-01,Electronics
+John  Garcia,user1039@company.com,North,3793.1515588285633,9756.721696189965,06-11-2023,electronics 
+Jane  Johnson,user249@outlook.com,East,300.2679803997178,384.578070370515,2023-09-07,CLOTHING
+Michael  Smith,user867@outlook.com,west ,2005.51402239114,11953.611439707056,2023-05-18,Furniture
+Tom  Lee,user850@gmail.com,EAST,-346.1185346099681,14086.917599470158,05-01-2023,Clothing
+JANE  Lee,user71@outlook.com,East,1443.9994084228772,,,electronics 
+David  smith ,user94@mail.com,northeast,3931.820563108071,10094.398879101233,2023-04-05,Food
+JANE  Anderson,user622@company.com,North,0.0,9306.213150739346,2023-09-15,Furniture
+JANE  Jones,user33@yahoo.com,North,1910.2348284381271,9694.228560309693,2023-02-03,Furniture
+Mike  Davis,@gmail.com,North,4884.257304709296,2821.114440771207,2023-11-01,electronics 
+Robert  Martinez,user448@outlook.com,Central,2813.8439595673626,-200.1281348675684,2023-03-25,Food
+Emma  Smith,user445@gmail.com,EAST,2850.960273550571,12557.575621849686,2023-03-22,Furniture
+Robert  Garcia,user943@mail.com,SOUTH,4617.093441037682,4876.392042977775,2023-08-02,Beauty
+Emma  smith ,user236@mail.com,  Central,2962.3434938666087,6537.802547492604,,Beauty Products
+David  Smith,user766@gmail.com,North,1729.64803649577,2111.179442467467,2023-02-06,  FURNITURE
+Lisa  Jones,user77@company.com,  North  ,2241.8507758915002,,2023-03-19,food
+Tom  Davis,user84@yahoo.com,west ,-382.40521170372085,9960.979855758927,2023-03-26,electronics 
+Jennifer  Jones,user615@company.com,south,,1633.2858162958094,2023-09-08,food
+Tom  Anderson,user82@,  Central,2291.427885344038,13716.756725794765,2023-03-24,  FURNITURE
+Robert  Jones,user457@mail.com,North,1830.9807630492323,8618.015287411105,2023-04-03,Furniture
+Tom  Jones,  user730@gmail.com  ,EAST,,3262.9349777541647,2023-01-01,Beauty
+David  Jones,user844@company.com,  Central,4586.621298021795,323.8358755104378,2023-04-25,Electronics
+Lisa  Martinez,user436@outlook.com,East,3394.3254825113045,2604.959654206104,2023-03-13,food
+Emma  Smith,user666@mail.com,East,2254.7771294736444,1292.9446976815875,10-29-2023,Food
+Jennifer  Garcia,user1024@company.com,  North  ,2171.7891820822324,13671.280882922902,2023-10-22,Furniture
+David  Anderson,user404@company.com,SOUTH,4982.999998630463,8499.682811536451,2023-02-09,electronics 
+Robert  Williams,user1116@gmail.com,  Central,80.60992207243854,6362.966310534454,2023-01-22,Beauty
+William  Davis,user918@outlook.com,Central,4067.281421540163,13521.326420515914,07-08-2023,Food
+William  Jones,user1108@outlook.com,North,2958.753583744788,2053.089939400076,2023-01-14,  FURNITURE
+Jennifer  Martinez,user104@mail.com,South,,8242.49777927811,15-04-2023,Clothing
+Lisa  Davis,user613@outlook.com,south,2319.666882825726,2145.8202896099056,2023-09-06,  FURNITURE
+John  Jones,user129@company.com,northeast,903.9931908844923,1154.792396566499,2023-05-10,food
+David  Lee,user62@yahoo.com,  North  ,0.0,9083.103950820985,2023-03-04,Beauty
+William  Johnson,user281@company.com,west ,3314.143662305888,2326.600251922584,2023-10-09,Furniture
+Sarah  Garcia,user1102@mail.com,West,4658.443167577291,,2023-01-08,Furniture
+David  Davis,user238@gmail.com,North,,13310.272078385735,2023-08-27,food
+John  Williams,user223@company.com,northeast,430.19683329294236,,2023-08-12,electronics 
+Sarah  Johnson,user145@company.com,North,306.3401492274435,10283.09828584333,2023-05-26,Electronics
+Jennifer  smith ,user1194@gmail.com,south,4775.598466551391,1558.0693404751055,2023-04-10,Beauty
+Robert  Jones,user373@company.com,south,,12812.319602641226,2023-01-09,Beauty Products
+Mary  Jones,user118@company.com,Central,2027.6179837053273,10762.748682879608,2023-04-29,Beauty Products
+Tom  Garcia,user921@yahoo.com,West,,1763.3753480013177,2023-07-11,CLOTHING
+David  Garcia,user250@yahoo.com,Central,4359.907854514325,228.42313861752615,2023-09-08,Beauty
+Robert  Brown,user92@company.com,South,,-595.8660156670345,2023-04-03,Electronics
+Mike  Garcia,user9@gmail.com,SOUTH,757.8555571953457,6750.262763799762,2023-01-10,CLOTHING
+Robert  Taylor,user449@mail.com,North,1889.1552310333782,7385.368803932935,2023-03-26,Furniture
+Robert  Wilson,user1003@gmail.com,West,,697.0293865891733,01-10-2023,Furniture
+John  Jones,user593@company.com,North,3153.493750917147,1413.3194265228028,2023-08-17,food
+Jane  Jones,user389@company.com,  Central,1525.4744700978727,14244.289459164158,2023-01-25,electronics 
+Sarah  Anderson,user1131@yahoo.com,North,1174.9422151203285,11493.189231950271,2023-02-06,Furniture
+Mary  Smith,user1164@gmail.com,west ,1370.5217149384234,9375.986003575395,2023-03-11,  FURNITURE
+David  Anderson,user557@outlook.com,North,2010.2047836087954,3638.5420311967773,2023-07-12,Furniture
+John  Johnson,user460@outlook.com,West,4939.360218540983,1833.3427342855923,2023-04-06,food
+john  smith ,user1178@gmail.com,South,367.2688196290686,13327.497717608152,2023-03-25,Electronics
+Lisa  Jones,user144@outlook.com,West,1844.670992967518,13436.64073151149,05-25-2023,electronics 
+Emma  Martinez,user501@company.com,North,0.0,1383.4229960806406,2023-05-17,electronics 
+Lisa    JOHNSON,user1181@mail.com,West,4083.22865424211,7252.275796684851,2023-03-28,food
+Tom  Lee,user539@mail.com,East,1438.974025527684,,2023-06-24,electronics 
+John    JOHNSON,user177@yahoo.com,North,4145.145641199368,14875.2027101223,2023-06-27,electronics 
+Jane  Martinez,invalid_email,Central,3070.470244479881,12828.445117153698,2023-01-25,CLOTHING
+Michael  Taylor,user796@company.com,SOUTH,1088.993266451842,5746.4430562063635,2023-03-08,  FURNITURE
+JANE  Lee,user661@outlook.com,North,1674.3923581503584,,2023-10-24,  FURNITURE
+Robert  Martinez,user1029@outlook.com,West,,7513.734642492015,2023-10-27,Food
+Tom  Brown,user7@yahoo.com,  North  ,4639.262720229024,6718.340824030414,2023-01-08,  FURNITURE
+Mike  Brown,user701@,EAST,1315.4135142870396,5557.667154477181,2023-12-03,Electronics
+John  Williams,user966@gmail.com,North,4227.767686113023,9940.998848330024,2023-08-25,  FURNITURE
+Robert  Wilson,user357@outlook.com,East,783.6764373916569,4523.74554659384,2023-12-24,Beauty
+John  Davis,user329@mail.com,East,299.56302933093554,2333.647873382381,2023-11-26,Furniture
+William  Johnson,user1171@yahoo.com,  Central,,,2023-03-18,electronics 
+Lisa  Wilson,user1124@gmail.com,  North  ,3679.143871777158,3746.262395653144,2023-01-30,Furniture
+Michael  Martinez,user258@yahoo.com,North,1517.140434032653,2750.4724751440444,2023-09-16,Furniture
+Emma  Jones,user997@company.com,west ,3743.589210833748,-929.3173814864812,2023-09-25,Electronics
+john  smith ,user372@gmail.com,Central,2408.4832926350277,10535.183544111886,2023-01-08,electronics 
+Michael  Johnson,user886@mail.com,East,1821.907912937185,2587.5576676135906,2023-06-06,Beauty Products
+Michael  Davis,user931@yahoo.com,North,2461.699434263474,14670.020033176548,2023-07-21,Beauty
+Jane  Anderson,  user950@gmail.com  ,EAST,3136.4200161120643,13020.567049916717,2023-08-09,Beauty Products
+William  Wilson,user525@mail.com,  Central,3368.6499522947415,13029.074976795877,2023-06-10,Beauty
+Mary    JOHNSON,user933@gmail.com,west ,2069.0535621110366,4448.820937842356,2023-07-23,CLOTHING
+Emma  Martinez,  user398@gmail.com  ,west ,3013.0457816531207,,2023-02-03,CLOTHING
+Robert  Lee,user859@company.com,North,4068.4432558368876,-478.17518934988345,2023-05-10,electronics 
+Jennifer  Anderson,user654@gmail.com,South,4383.668819459688,,2023-10-17,Beauty
+Lisa  Davis,user440@,West,2996.3871769610378,2683.6013864711786,03-17-2023,Food
+Robert  Johnson,user531@mail.com,  Central,3016.8306389587196,13034.662582019237,2023-06-16,Beauty Products
+JANE  Williams,user226@yahoo.com,North,,13938.574975961836,2023-08-15,  FURNITURE
+Lisa  Johnson,user228@company.com,EAST,1424.7094823866769,6743.710635911137,2023-08-17,  FURNITURE
+john  Jones,user1111@mail.com,northeast,417.9563139860537,9575.499693447362,2023-01-17,Furniture
+Mary  Taylor,user212@,northeast,2325.2715573148835,11041.815526495906,,  FURNITURE
+Lisa  Garcia,user79@yahoo.com,North,1749.764175779339,14208.514925481251,2023-03-21,Electronics
+john  Martinez,invalid_email,northeast,4568.817601446048,13927.412127267777,2023-05-29,Beauty Products
+Lisa  Williams,user672@company.com,SOUTH,-16.5840740839389,3178.983454886409,2023-11-04,Furniture
+Emma  Jones,  user807@gmail.com  ,North,2278.8982949660526,,2023-03-19,electronics 
+john  Smith,user668@company.com,northeast,1216.3331133986594,82919.97976885209,2023-10-31,  FURNITURE
+Jane  Martinez,user133@outlook.com,North,207.303497568756,9642.664382499468,2023-05-14,Electronics
+john  smith ,user894@company.com,North,1741.123507818479,389.07855971141,2023-06-14,Furniture
+JANE  Brown,user408@company.com,  North  ,4710.805421032972,2835.1053018322996,2023-02-13,Beauty
+Jennifer  Taylor,user764@yahoo.com,SOUTH,3700.1792243441337,6327.730769406918,2023-02-04,CLOTHING
+Sarah  Lee,user507@mail.com,Central,2788.7886661338503,3310.3973184083775,2023-05-23,Food
+Robert    JOHNSON,user1009@yahoo.com,North,1664.542757934855,14952.434918914925,2023-10-07,  FURNITURE
+Jane  Anderson,user504@yahoo.com,  North  ,,6064.915039320298,2023-05-20,Beauty Products
+Robert  Anderson,user767@gmail.com,North,1523.3688739629881,77985.87179641568,2023-02-07,electronics 
+David    JOHNSON,user347@gmail.com,North,4518.392276704513,7823.645403696278,2023-12-14,Clothing
+Lisa  Davis,user386@yahoo.com,  North  ,3992.717172632357,11929.9307622623,01-22-2023,Food
+David  Brown,user0@mail.com,East,,11224.387749198637,2023-01-01,Furniture
+Robert  Lee,user360@yahoo.com,North,2850.437505535782,6767.793056522672,2023-12-27,Electronics
+Mary  Lee,user479@gmail.com,northeast,4111.41354317736,13981.722821409383,2023-04-25,Electronics
+Tom  Jones,user475@yahoo.com,East,,3952.5032282396637,2023-04-21,Furniture
+john  smith ,user1097@company.com,North,2700.9352418341014,3236.8744777651336,2023-01-03,food
+Jane  Jones,  user888@gmail.com  ,Central,2775.769273220993,13650.710594145803,2023-06-08,Food
+Robert  Taylor,user952@gmail.com,East,-170.34956673900723,11473.094188759496,,Electronics
+JANE  Taylor,user861@,West,4249.93528331101,8077.65869912087,2023-05-12,Beauty Products
+Michael  Anderson,user705@outlook.com,SOUTH,653.3460085347388,6110.128144892663,2023-12-07,Beauty
+David  Lee,user172@outlook.com,South,3762.640640103846,10271.800171695115,2023-06-22,Food
+Mary  Williams,user450@yahoo.com,North,449.04625558952864,,2023-03-27,Furniture
+John  Davis,user125@yahoo.com,south,2994.4945285344525,7741.246900283617,2023-05-06,Electronics
+Lisa  Johnson,user1036@yahoo.com,south,3219.884695888993,11100.603106126784,2023-11-03,Beauty Products
+Mike  Wilson,user530@gmail.com,EAST,255.0690396559694,10796.271650223734,,Beauty
+William  smith ,user90@outlook.com,  Central,1401.5510656726435,9005.46679929954,2023-04-01,electronics 
+Robert  Johnson,user566@company.com,North,1256.8195916653888,6323.85764789734,2023-07-21,  FURNITURE
+Lisa  Brown,user181@gmail.com,EAST,,10331.51131468953,2023-07-01,Beauty
+Mary  Garcia,user1147@mail.com,East,2255.3131817411477,3885.062165204891,2023-02-22,Furniture
+john  Martinez,user414@outlook.com,East,4656.680257942201,5706.264007023287,02/19/2023,Furniture
+Mike  Lee,user251@yahoo.com,west ,1434.7425404569015,9518.589816543205,2023-09-09,food
+Michael  Jones,user69@company.com,North,4430.032832595221,7761.982467863066,2023-03-11,Beauty Products
+John  Wilson,user131@yahoo.com,west ,1268.9085968044703,10125.192179814409,2023-05-12,Beauty
+Sarah  Smith,user300@mail.com,  North  ,,3799.4834464996047,2023-10-28,  FURNITURE
+john  Garcia,user1177@outlook.com,East,63.40534161123784,4464.585530706531,2023-03-24,Furniture
+Jane  Taylor,user326@outlook.com,west ,2488.36507584798,14526.311728857292,11-23-2023,  FURNITURE
+Emma  Martinez,user1157@mail.com,SOUTH,4792.7836930322555,9659.537250526575,04-03-2023,food
+John  Taylor,user903@gmail.com,south,1812.6607715737873,8713.274319984946,2023-06-23,Beauty Products
+Jane  Wilson,user499@company.com,North,1964.1999323676905,2621.125469991052,05-15-2023,electronics 
+John  Smith,user@,west ,1719.7865137865392,11932.604969810858,2023-01-26,Food
+William  Brown,user364@,west ,1239.4806610793155,1539.9447040565842,2023-12-31,Beauty
+Michael  Lee,user495@company.com,SOUTH,1900.350138891662,13420.198556191319,2023-05-11,Food
+Jennifer  Davis,user1191@gmail.com,northeast,86.58991214925047,1113.3524560910655,2023-04-07,Furniture
+Robert    JOHNSON,user338@,South,4972.355574416423,10734.223254282937,2023-12-05,Electronics
+William  Jones,@gmail.com,northeast,2360.304064151355,1740.0990266977522,2023-02-26,electronics 
+JANE  Williams,user164@mail.com,south,3879.1819035670655,7747.58151809959,,  FURNITURE
+john  smith ,user28@mail.com,northeast,2970.2420198689533,13923.411422823569,01-29-2023,food
+John  Martinez,user516@mail.com,North,2285.249653697597,,2023-06-01,food
+Lisa    JOHNSON,user193@,south,,13691.902728044732,2023-07-13,CLOTHING
+JANE  Davis,user331@company.com,EAST,871.210070635392,9712.73624118346,2023-11-28,Food
+Lisa  Smith,user@,EAST,3021.2444799929362,7661.885507593039,2023-06-10,Electronics
+John  Anderson,user169@,North,3078.563549510946,2557.5170001056927,06-19-2023,electronics 
+Jane  smith ,user809@yahoo.com,North,,,2023-03-21,Beauty
+Michael  Lee,user652@company.com,North,1280.2721135907586,5460.862259390751,2023-10-15,  FURNITURE
+john  Williams,user173@company.com,northeast,3395.323479265164,4064.910391205898,2023-06-23,Beauty Products
+Tom  Johnson,  user518@gmail.com  ,west ,3992.597727181425,14428.03010065592,03-06-2023,electronics 
+Lisa  Martinez,user1041@gmail.com,North,3060.646314993911,80929.25745360577,2023-11-08,Clothing
+David  Lee,user838@company.com,North,4830.869982605746,3561.1158460371444,2023-04-19,Furniture
+Jane  Martinez,user491@gmail.com,south,4107.067287675709,159.00315088092702,2023-05-07,Beauty
+john    JOHNSON,user73@yahoo.com,North,3594.447367548615,695.2248019628057,2023-03-15,food
+Lisa  Wilson,@gmail.com,  Central,3907.857593158843,9832.489118451405,2023-03-21,  FURNITURE
+Tom  Garcia,user587@company.com,North,351.46456884249193,9047.96804627558,2023-08-11,Clothing
+Mike  Wilson,  user657@gmail.com  ,North,3936.1641033367973,6423.143188199157,2023-10-20,food
+Lisa  Smith,user@,West,3947.491192838901,14943.744946365116,2023-08-23,Clothing
+Emma  Williams,user214@company.com,  Central,946.8572312979098,11747.761936170915,2023-08-03,Furniture
+Jane  smith ,user162@outlook.com,North,,1485.9593980138573,2023-06-12,electronics 
+John  Johnson,user132@mail.com,North,4918.657672242632,12777.706084099222,2023-05-13,  FURNITURE
+john  Davis,email,Central,3333.38801204481,11204.098143969375,2023-06-07,Beauty Products
+Mary  Wilson,user597@gmail.com,North,864.871540520699,5010.0031652325515,2023-08-21,Furniture
+Sarah  Brown,user1136@outlook.com,south,4095.0957010968727,2552.2143562311926,2023-02-11,electronics 
+Robert  Johnson,user185@mail.com,west ,4674.805365129077,74461.94307138873,2023-07-05,food
+Lisa  Brown,user41@yahoo.com,North,1428.4301081913839,2087.9033992957857,2023-02-11,CLOTHING
+Robert  Brown,user692@outlook.com,South,4809.012267228145,14513.1888591667,2023-11-24,Clothing
+David  Martinez,user108@outlook.com,South,628.7715008506879,2904.6597765587794,2023-04-19,Clothing
+William  Smith,user974@outlook.com,west ,4833.05777385352,8095.451888030238,2023-09-02,electronics 
+Mike  Williams,user568@mail.com,North,1609.3020105579517,14702.081401632571,2023-07-23,electronics 
+William  Lee,user737@company.com,EAST,316.4610982968724,,2023-01-08,electronics 
+Jennifer  Brown,user1084@company.com,west ,-152.261041682783,10990.827735402198,2023-12-21,  FURNITURE
+Mike  Davis,user365@outlook.com,south,,3611.6697651806858,2023-01-01,Beauty Products
+Mary  Smith,user483@mail.com,North,4138.36492732258,11730.533614732005,2023-04-29,Beauty
+Mike  Smith,user468@gmail.com,North,159.22743597733967,9616.222278194038,2023-04-14,Clothing
+David  Brown,user24@yahoo.com,North,2456.345901813874,2808.2776066417937,2023-01-25,Electronics
+Michael    JOHNSON,user857@outlook.com,North,4552.264941410085,14428.010489591257,05-08-2023,  FURNITURE
+John  Taylor,user772@mail.com,East,399.15140608513497,87222.10839187769,02/12/2023,Electronics
+Jane  Martinez,user1160@mail.com,south,,6530.606503850887,2023-03-07,food
+Robert  Brown,user692@outlook.com,South,4809.012267228145,14513.1888591667,2023-11-24,Clothing
+William  Jones,user366@mail.com,SOUTH,733.176660749256,11470.935860408863,2023-01-02,Clothing
+john  smith ,user963@company.com,North,2153.5199193590306,9667.442501880265,2023-08-22,Beauty Products
+Mary  Johnson,user1125@yahoo.com,East,4342.527904534194,77037.87509436782,2023-01-31,Clothing
+John  Taylor,user383@outlook.com,  Central,3912.721920563785,8859.744640932737,2023-01-19,food
+Tom  Garcia,user998@mail.com,  North  ,2061.761856041392,13423.31416338691,2023-09-26,CLOTHING
+Jennifer  Martinez,user717@,south,,14134.393250180261,12-19-2023,Electronics
+Jane  Davis,user454@company.com,south,446.92444621996077,12562.952086904237,2023-03-31,Clothing
+Emma  Taylor,user264@mail.com,SOUTH,2944.951226859966,888.3207557328993,2023-09-22,  FURNITURE
+Mike  Jones,user868@mail.com,North,149.11498717432872,7679.390865192778,2023-05-19,Furniture
+JANE  Johnson,user232@mail.com,south,2937.099341947156,1153.3794619470561,2023-08-21,electronics 
+Sarah  Wilson,user444@company.com,  North  ,2673.3531880560317,14934.72398837833,2023-03-21,CLOTHING
+William  smith ,user395@gmail.com,South,4109.334135175464,6764.811068163749,2023-01-31,Beauty Products
+Jane  Smith,  user849@gmail.com  ,North,4410.431044696525,6060.441576195742,2023-04-30,  FURNITURE
+Emma    JOHNSON,user176@yahoo.com,  Central,2803.8236359225425,2194.819580783147,26-06-2023,Electronics
+John  Wilson,user18@yahoo.com,North,3770.7970515134502,8731.769701548068,2023-01-19,Furniture
+john  Smith,user1122@mail.com,  North  ,,14071.798769152578,01-28-2023,electronics 
+Jane  Johnson,user249@outlook.com,East,300.2679803997178,384.578070370515,2023-09-07,CLOTHING
+Mike  Martinez,user934@gmail.com,SOUTH,0.0,11350.400180761124,2023-07-24,Furniture
+Emma  Williams,user781@company.com,Central,4190.283568778916,3574.494560882083,2023-02-21,electronics 
+Emma  Garcia,@gmail.com,south,1513.9504348453522,10431.672716092755,2023-08-19,electronics 
+John  Lee,user61@company.com,West,1210.4067200569978,,2023-03-03,electronics 
+Lisa  Williams,user272@gmail.com,south,-232.66476032188746,8952.632233015514,,food
+John  Williams,user966@gmail.com,North,4227.767686113023,9940.998848330024,2023-08-25,  FURNITURE
+Jennifer  Jones,user278@mail.com,North,2250.41485259829,8042.523822411197,2023-10-06,Furniture
+John  Anderson,user965@company.com,North,2760.2135260969726,13552.156674835873,2023-08-24,CLOTHING
+Sarah    JOHNSON,user694@yahoo.com,  North  ,,1383.1300465449697,2023-11-26,electronics 
+Jennifer  Lee,user368@company.com,  Central,2248.312606687762,,2023-01-04,Clothing
+john    JOHNSON,user1151@yahoo.com,North,4346.49915231797,,02-26-2023,Food
+David  Williams,user735@mail.com,EAST,226.1716424920581,1392.5546689705852,2023-01-06,CLOTHING
+David  smith ,user939@yahoo.com,west ,2558.0946647273136,12772.623614458294,2023-07-29,electronics 
+Sarah  Wilson,user987@gmail.com,North,1621.0748076380316,5940.770853948313,2023-09-15,Beauty
+Mike  smith ,user820@mail.com,South,3231.83559900623,14082.869842115073,,Electronics
+JANE  Lee,  user916@gmail.com  ,Central,311.4920975053738,2326.0508879612075,2023-07-06,Furniture
+Emma    JOHNSON,user547@gmail.com,North,1399.6207041967991,8700.081475727302,2023-07-02,Furniture
+Jane  Wilson,user1013@yahoo.com,North,4201.113993293113,13996.456698082931,2023-10-11,Electronics
+Jane  Davis,user688@outlook.com,south,1846.7650599991646,10072.799703816176,2023-11-20,Electronics
+Tom  Lee,user738@yahoo.com,North,242.84133942489788,10954.55961432686,,Furniture
+John  Anderson,user191@gmail.com,EAST,3307.3721701130426,3867.27727028531,2023-07-11,Beauty Products
+Jane  Wilson,user456@outlook.com,SOUTH,0.0,8467.758164911695,2023-04-02,Beauty
+John  Garcia,user393@company.com,  Central,2744.5071937898892,8207.218496698082,2023-01-29,Clothing
+Mike  smith ,user675@mail.com,west ,4371.563577725256,3570.237395877277,2023-11-07,Beauty Products
+David  Smith,user760@gmail.com,South,354.05438983617177,13394.344941517786,2023-01-31,Beauty
+Sarah  Wilson,user818@mail.com,  North  ,2158.6877213687194,8491.149387963927,2023-03-30,Furniture
+Michael  smith ,user728@company.com,EAST,3633.94448442596,6750.683233505897,2023-12-30,Beauty Products
+Jennifer  Taylor,user419@,North,2919.669272364251,10956.691632521797,2023-02-24,electronics 
+David  Anderson,user375@gmail.com,  North  ,3426.848861812739,2955.9026505710876,2023-01-11,CLOTHING
+Mike  Taylor,user412@outlook.com,North,1690.1934827447694,1320.8827416683773,2023-02-17,Clothing
+Jennifer  Johnson,user74@gmail.com,Central,3132.3132277014975,1545.5714517326328,2023-03-16,Furniture
+Mike  smith ,user1198@mail.com,North,1370.6330196974627,841.7369226933521,2023-04-14,food
+Robert  Anderson,user991@mail.com,North,4535.855921203936,10170.800080170138,2023-09-19,Clothing
+Mike  smith ,user500@,SOUTH,,11981.566253730798,2023-05-16,Food
+David  Smith,user919@gmail.com,  Central,,12540.001482629434,2023-07-09,electronics 
+Emma  Davis,  user616@gmail.com  ,East,4662.114996416715,14218.72038222824,2023-09-09,electronics 
+Robert  Lee,user114@company.com,  Central,125.12556731979315,8166.303312102366,2023-04-25,Beauty
+Emma  Jones,user417@company.com,South,4676.9130816670895,,2023-02-22,Clothing
+David  Williams,user601@company.com,Central,,990.4578852579278,,Electronics
+Lisa  Garcia,user604@outlook.com,  Central,3629.204598445861,6264.620173946914,,Beauty Products
+Michael  Jones,user1054@mail.com,East,1319.2444871097618,,2023-11-21,Furniture
+Robert  Williams,user89@gmail.com,West,3768.3268279225117,,2023-03-31,Electronics
+Jane  Smith,user945@outlook.com,west ,-339.3368429310533,2018.4411167840265,2023-08-04,Food
+Mike    JOHNSON,  user925@gmail.com  ,West,3651.774131613459,662.989148275627,2023-07-15,electronics 
+Sarah  Garcia,user753@gmail.com,EAST,2047.230796683648,,2023-01-24,Food
+Tom  Anderson,user498@company.com,West,3724.3530139428008,7554.328728304877,2023-05-14,Food
+Mike  Garcia,user1008@gmail.com,North,4723.833749813232,12558.167371621135,06-10-2023,Electronics
+Emma  Smith,user1079@mail.com,  North  ,422.74209631242525,9305.416599380367,2023-12-16,Clothing
+Tom  Taylor,user1072@yahoo.com,West,2038.3996191608937,10068.897378222524,12-09-2023,Beauty
+Lisa  Martinez,user11@gmail.com,northeast,-319.97854293843545,883.3585273839469,2023-01-12,Beauty Products
+john  Taylor,user396@outlook.com,North,2639.9046221058306,4998.525900561304,2023-02-01,  FURNITURE
+John  Davis,user862@gmail.com,west ,4929.552835449419,12015.408743841588,2023-05-13,CLOTHING
+Emma  Anderson,user555@yahoo.com,EAST,2864.3336652428297,10270.72926874145,2023-07-10,Furniture
+Jane  Anderson,user42@mail.com,East,2218.9841355793055,14985.83752174431,2023-02-12,Electronics
+Sarah  Martinez,user167@gmail.com,EAST,2045.8783928595985,8220.235943690268,2023-06-17,Beauty Products
+Lisa  Smith,user416@mail.com,northeast,0.0,13728.948949022151,2023-02-21,CLOTHING
+john  Smith,user576@gmail.com,  North  ,2590.2166572960778,12742.384928012722,2023-07-31,Beauty
+David    JOHNSON,user267@yahoo.com,West,1756.8471583435403,14935.113132447805,2023-09-25,CLOTHING
+Jane  Wilson,user926@company.com,northeast,,11466.433744962538,2023-07-16,Furniture
+Sarah  Lee,user426@outlook.com,EAST,4369.642607271474,10037.78898195901,2023-03-03,CLOTHING
+JANE  Smith,user690@company.com,North,3079.442223299304,9143.899432486554,2023-11-22,Beauty Products
+Michael  Lee,user544@company.com,  North  ,2077.88070299797,10953.495060761628,29-06-2023,Food
+Mary  Brown,user1199@gmail.com,northeast,3899.7531548355755,3006.3153613218137,2023-04-15,Furniture
+Emma  Garcia,user674@mail.com,West,3251.844283185586,1454.0604217077607,2023-11-06,Electronics
+Tom  Wilson,user@,  Central,1555.997225944619,1014.0237298096336,2023-11-21,Electronics
+Mike  Taylor,user1127@mail.com,  Central,530.0448744546721,12891.206763714117,2023-02-02,electronics 
+Jennifer  Taylor,user419@,North,2919.669272364251,10956.691632521797,2023-02-24,electronics 
+Lisa  Smith,user159@,North,3288.092763716187,2934.3961692200496,2023-06-09,Furniture
+Jane  Martinez,user1182@outlook.com,west ,1127.0603026616402,565.0820490473386,2023-03-29,Beauty
+Emma  Garcia,user257@yahoo.com,south,2881.379597503784,12215.81586677771,2023-09-15,Food
+Tom  Lee,user971@yahoo.com,North,3105.236935822568,5747.186914355172,2023-08-30,Clothing
+Sarah  Davis,user335@yahoo.com,North,2062.623159929388,13990.776570422486,2023-12-02,Beauty Products
+john  Brown,user1011@company.com,West,695.2479937141644,79540.79374477538,2023-10-09,Beauty
+Jennifer  Davis,user15@company.com,EAST,174.9248619489078,6525.0362244785,2023-01-16,Electronics
+John  Davis,user515@outlook.com,North,4218.7186144193865,10095.886816328399,2023-05-31,electronics 
+Robert  Taylor,user324@mail.com,South,3898.4045625528083,12224.283034283888,2023-11-21,Furniture
+David  Williams,user768@company.com,North,1607.413099229234,,2023-02-08,Furniture
+Sarah  Garcia,user607@company.com,  Central,3043.9551753447768,12862.922631381702,2023-08-31,electronics 
+Jane  Jones,user389@company.com,  Central,1525.4744700978727,14244.289459164158,2023-01-25,electronics 
+John  Davis,user904@yahoo.com,West,949.9973815448268,4033.2352436764654,2023-06-24,Clothing
+Robert  Johnson,user843@mail.com,West,3657.9055322172885,12120.994323344077,2023-04-24,Furniture
+Tom  smith ,user222@company.com,South,3032.1247377346094,,2023-08-11,Furniture
+John    JOHNSON,user179@gmail.com,Central,882.608096044265,10146.974248130367,2023-06-29,Electronics
+John  Anderson,user884@outlook.com,EAST,1069.6011775909603,57969.74423857011,2023-06-04,Beauty Products
+Emma  Martinez,user99@gmail.com,SOUTH,0.0,2968.1479444738234,2023-04-10,food
+Lisa  Johnson,user836@yahoo.com,  North  ,4071.014592222955,11913.316674575555,2023-04-17,food
+Emma  Davis,email,North,1573.7047926292898,4088.2597141950337,2023-01-28,food
+Mary  Wilson,user521@mail.com,North,4747.454301882657,,,Food
+Sarah  Lee,  user761@gmail.com  ,  Central,2116.1041725292826,3050.2451515825474,2023-02-01,  FURNITURE
+Mary  Anderson,user22@company.com,west ,2318.701793208498,3569.5924974538043,2023-01-23,electronics 
+john  Garcia,email,  North  ,1815.1510711317178,1433.1495298747695,2023-12-23,  FURNITURE
+David  Lee,user733@yahoo.com,northeast,3125.586589570751,13504.048861972215,2023-01-04,Food
+Michael  Smith,user1062@yahoo.com,South,4697.441026954251,7428.830546566382,11-29-2023,Beauty Products
+William  smith ,user1185@mail.com,  North  ,2443.571761412327,1089.4397665614106,04/01/2023,Clothing
+Mary  Lee,user611@outlook.com,North,149.68235229898465,11980.318404184443,,Beauty Products
+John  Garcia,user1089@yahoo.com,  North  ,442.1050925414355,12910.242304707497,2023-12-26,Furniture
+Tom  Taylor,user@,North,4195.777628676476,7597.984181393654,12-07-2023,Furniture
+Emma  Williams,user431@yahoo.com,East,720.009403117756,14004.574464030373,2023-03-08,Furniture
+Mike  Williams,user895@outlook.com,North,,7671.715214525052,2023-06-15,  FURNITURE
+Robert  Smith,user217@company.com,East,2115.1074218946537,,06-08-2023,food
+Michael  Wilson,invalid_email,SOUTH,2006.01872248791,4117.487130631023,2023-07-23,Furniture
+Lisa  Taylor,user1032@mail.com,North,,389.74925045124456,,food
+Michael  Lee,user1043@outlook.com,West,1180.2396992246238,1454.938203704313,2023-11-10,Clothing
+Mary  Jones,user93@gmail.com,  North  ,3797.388167758196,7460.2893221888,2023-04-04,food
+john  Martinez,user914@gmail.com,North,1362.1523574759342,13982.798228831987,2023-07-04,electronics 
+Mike  Smith,user68@gmail.com,North,3117.098838377365,10246.204041913285,2023-03-10,Furniture
+Lisa  Martinez,user1118@outlook.com,North,,4081.427442742504,01/24/2023,CLOTHING
+Robert  Jones,user284@company.com,East,3851.626904800388,3385.0101668906104,2023-10-12,Furniture
+Lisa  Jones,invalid_email,south,4324.248811427121,11179.677511653203,2023-11-28,  FURNITURE
+David  Anderson,user85@yahoo.com,EAST,2996.30352892803,10269.424778731382,2023-03-27,Furniture
+JANE    JOHNSON,user434@mail.com,West,2037.235806490764,1715.1655534776787,2023-03-11,Furniture
+John  smith ,user910@,South,255.41176127403654,543.8785100860705,2023-06-30,Furniture
+Mike  Davis,user153@company.com,SOUTH,132.94370723729293,13737.820111651181,,Food
+John  smith ,user75@outlook.com,west ,1593.8032070304398,12393.02625522772,03-17-2023,Beauty Products
+John  Davis,user1113@outlook.com,North,2387.5208074932116,13734.741667035314,2023-01-19,Furniture
+john  Johnson,user387@gmail.com,West,1021.4162976955199,5077.278671457398,2023-01-23,Beauty Products
+John  smith ,user789@outlook.com,EAST,1586.0269864175102,10187.863441741953,2023-03-01,Food
+john  Taylor,@gmail.com,North,954.6182716378078,2547.629696893328,08-04-2023,Furniture
+john  Smith,user446@company.com,SOUTH,784.3836695831081,13855.292430427045,2023-03-23,CLOTHING
+Michael  Wilson,user703@gmail.com,North,878.9257353640431,14332.109891124173,2023-12-05,Beauty
+Mike  Taylor,user188@outlook.com,SOUTH,263.1093934425594,14117.187802593471,,Beauty Products
+Mike  Smith,user271@mail.com,West,4139.020188514013,13576.346892281159,2023-09-29,Beauty
+Emma  smith ,user236@mail.com,  Central,2962.3434938666087,6537.802547492604,,Beauty Products
+David  Davis,user487@mail.com,North,4338.1475581117975,2728.9525800082197,2023-05-03,CLOTHING
+JANE  Williams,user1189@yahoo.com,North,,3565.264306426746,2023-04-05,  FURNITURE
+Robert  Davis,user559@yahoo.com,North,4748.901875915803,7679.719164822373,2023-07-14,Furniture
+Michael  Lee,user117@gmail.com,west ,3513.4650498406068,9422.183702827651,2023-04-28,Food
+john  Wilson,user637@yahoo.com,South,3660.0835123621705,10309.501661171005,2023-09-30,Clothing
+Jennifer  Garcia,user1150@company.com,North,4368.973761555344,66288.9771872809,2023-02-25,Clothing
+William    JOHNSON,user801@outlook.com,Central,748.9353645090654,3487.0988589434087,2023-03-13,electronics 
+Michael  Williams,user750@yahoo.com,North,4294.776508372022,1132.6371396793559,2023-01-21,Food
+John  Jones,user512@outlook.com,northeast,967.1204091510231,,2023-05-28,Furniture
+Lisa  Johnson,user633@company.com,North,3841.000287229473,1510.7467585214463,2023-09-26,Furniture
+Mike  Anderson,user898@mail.com,west ,4087.9396340992985,3469.658837051564,18-06-2023,electronics 
+William  Lee,user1190@outlook.com,Central,2085.164465575936,6099.801002984567,2023-04-06,Beauty
+Tom  Taylor,  user978@gmail.com  ,northeast,3172.313579854472,7113.518615007467,2023-09-06,CLOTHING
+Sarah  Martinez,user126@company.com,  Central,3513.540770192407,1674.1901471890676,2023-05-07,Electronics
+David  Martinez,  user790@gmail.com  ,SOUTH,0.0,4329.7849057016265,2023-03-02,CLOTHING
+Lisa  Smith,user@,North,2900.140020733337,1388.2168560902696,2023-04-10,  FURNITURE
+Emma    JOHNSON,user116@gmail.com,Central,4371.446000447095,6667.011712155527,2023-04-27,CLOTHING
+Emma  Williams,user473@gmail.com,East,320.09877099935983,7873.505840367083,2023-04-19,Food
+john  Jones,user740@gmail.com,west ,1739.160026300717,7575.31757349573,2023-01-11,Beauty Products
+Lisa  Wilson,user1081@company.com,  North  ,4941.214175975445,14439.243215172473,2023-12-18,Electronics
+john  Martinez,user57@mail.com,North,,7654.294340135877,2023-02-27,  FURNITURE
+Tom  Brown,user603@yahoo.com,EAST,4166.126892371445,,2023-08-27,Beauty
+JANE  Davis,user786@company.com,West,3784.9577337171795,3196.0779241008318,2023-02-26,Beauty
+JANE  Anderson,user830@mail.com,SOUTH,325.9172252578366,14447.08534925276,2023-04-11,Furniture
+John  Williams,user119@outlook.com,west ,4716.1629259848205,10160.939479674358,2023-04-30,Beauty
+Tom  Jones,user656@gmail.com,North,,7436.786212144602,2023-10-19,  FURNITURE
+Robert  Martinez,user1029@outlook.com,West,,7513.734642492015,2023-10-27,Food
+John  smith ,user669@outlook.com,North,4069.133861457523,11594.952838408135,2023-11-01,Clothing
+Jennifer  Brown,@gmail.com,SOUTH,2178.2902179101175,10288.44419325913,2023-04-16,Furniture
+William  Jones,user635@outlook.com,south,1998.098913726262,2949.5077232342082,2023-09-28,Food
+Sarah  Wilson,user369@gmail.com,  Central,483.8666891635337,,2023-01-05,Electronics
+Sarah  Taylor,user268@company.com,East,4483.665224119752,6678.408456889507,2023-09-26,Electronics
+Mike  Jones,user655@gmail.com,South,4634.715749327508,7420.82343549075,10-18-2023,Beauty
+JANE  Johnson,user819@mail.com,North,3305.9386471993703,2750.408952363366,2023-03-31,Electronics
+Sarah  Jones,test@,south,1844.38482343099,8595.789515417087,,Food
+Jane  Brown,user969@outlook.com,West,2909.184749153812,6258.802652080764,,food
+William  Johnson,user46@outlook.com,West,295.59114802724537,10037.337721602535,2023-02-16,Clothing
+Tom  Martinez,user349@mail.com,EAST,675.0421286832727,9439.8102757845,2023-12-16,Electronics
+Mary  Martinez,user1105@yahoo.com,northeast,2920.156401436239,7347.4350294890555,2023-01-11,Beauty
+Emma  Johnson,user876@company.com,North,1933.3853331905275,3588.1297080625445,,Furniture
+Robert  Anderson,user773@company.com,northeast,3816.3855894739727,11911.11933545573,2023-02-13,food
+John  Smith,user195@yahoo.com,South,2197.164301789187,,2023-07-15,  FURNITURE
+john  Jones,user102@gmail.com,SOUTH,,7758.9482111599955,2023-04-13,Beauty Products
+JANE  Williams,user4@mail.com,North,868.2463163829083,,2023-01-05,Beauty Products
+John  Brown,user619@mail.com,northeast,,2795.0304139375116,2023-09-12,CLOTHING
+Jennifer  Davis,user571@company.com,North,2391.4861415479522,50505.72158304179,2023-07-26,Furniture
+Jennifer  Lee,user52@outlook.com,East,0.0,3936.4403257377926,2023-02-22,electronics 
+David  Brown,  user263@gmail.com  ,West,330.56813922088526,10072.09754708744,2023-09-21,Beauty Products
+JANE  Garcia,user1166@mail.com,South,576.7382263690807,13922.350668342837,2023-03-13,Furniture
+Tom  Lee,user443@mail.com,west ,4024.9088135552865,11175.958143993184,2023-03-20,Beauty Products
+Robert  Williams,user1066@gmail.com,northeast,600.1968549273936,4935.149072617315,2023-12-03,Beauty Products
+William  Brown,user782@company.com,EAST,4550.550574222111,362.9128866612271,2023-02-22,  FURNITURE
+Robert  Lee,user837@mail.com,west ,4633.994821100414,8440.956260478488,2023-04-18,food
+William  Lee,test@,SOUTH,563.5939005024891,,2023-02-07,Beauty
+Emma  Garcia,user691@company.com,  Central,1664.2338699372385,14561.264593854588,2023-11-23,  FURNITURE
+Emma  Jones,user304@company.com,south,4242.0917609233165,9565.448311650305,2023-11-01,Furniture
+john  Brown,user341@mail.com,East,4732.326987958829,3231.860333910811,2023-12-08,food
+Mike    JOHNSON,user996@yahoo.com,EAST,674.2708457582823,642.7391051956303,2023-09-24,CLOTHING
+Jennifer  Wilson,user313@mail.com,Central,3145.384341274547,11156.134533008428,2023-11-10,Beauty Products
+Michael  Garcia,user149@company.com,SOUTH,1145.1315474080168,-114.31948243013721,2023-05-30,Clothing
+John  Anderson,user124@company.com,Central,1170.0624915421693,14444.715499530972,,electronics 
+Mary  Martinez,user1135@yahoo.com,EAST,1886.3198773312367,,2023-02-10,CLOTHING
+Emma  Davis,@gmail.com,North,3490.017940748086,6927.251598258018,2023-07-29,Beauty
+Robert  Brown,user697@gmail.com,West,3888.751218759047,66705.23260432816,2023-11-29,Beauty
+Lisa  Anderson,invalid_email,North,365.2395991374578,485.0006860781668,2023-10-27,electronics 
+Mary    JOHNSON,user50@gmail.com,west ,3073.315116890941,1221.652878109937,2023-02-20,  FURNITURE
+Lisa  Brown,user988@company.com,North,,,2023-09-16,Clothing
+Mary    JOHNSON,user726@mail.com,East,3724.3465458603882,533.9443963376686,28-12-2023,Food
+Mike  Williams,user799@outlook.com,West,936.5199496744987,11997.415219663339,2023-03-11,Furniture
+John  Johnson,user833@outlook.com,northeast,778.4580929199793,1041.5053611902913,2023-04-14,Beauty Products
+john  Anderson,user353@,  North  ,2040.0347235967915,6878.857507943283,2023-12-20,Electronics
+Sarah  Brown,user397@gmail.com,northeast,3462.086539908317,2848.084339705548,2023-02-02,Food
+Lisa  Wilson,user142@mail.com,North,4112.445995795558,3412.0132229149203,2023-05-23,electronics 
+Emma  Martinez,user470@outlook.com,North,4081.2145573803687,1495.1301106710755,2023-04-16,food
+Mike  Williams,user882@,North,1298.2557436028733,5513.506324084738,2023-06-02,Beauty
+Tom  Anderson,user653@gmail.com,North,3019.840898392277,249.70001771699074,2023-10-16,Beauty
+William  Williams,user399@yahoo.com,EAST,811.9015734253799,4211.637539542095,2023-02-04,Clothing
+JANE  Williams,user511@yahoo.com,North,535.1380396646682,12653.819618039692,,Furniture
+john  smith ,user372@gmail.com,Central,2408.4832926350277,10535.183544111886,2023-01-08,electronics 
+Jennifer  Williams,user320@mail.com,south,675.6127909080521,7309.77124200746,2023-11-17,Clothing
+Michael  Davis,user19@outlook.com,south,4359.811718921313,2694.9347166914054,2023-01-20,Beauty
+Robert  Jones,user684@yahoo.com,west ,3975.6619904347467,12889.70416012291,11-16-2023,food
+Jennifer  Martinez,user35@mail.com,North,200.7952472293526,9731.469890898527,2023-02-05,electronics 
+Mary  Lee,user824@yahoo.com,North,2371.751700214862,13244.86548468216,2023-04-05,Furniture
+Michael  Wilson,user902@yahoo.com,west ,4264.458452062796,-716.5431442731165,06-22-2023,Electronics
+William  Wilson,user505@mail.com,Central,2398.452723422638,9331.780633123593,2023-05-21,food
+Sarah  Davis,  user827@gmail.com  ,  North  ,1747.5018306580198,6177.624128024838,2023-04-08,Food
+John    JOHNSON,user1144@outlook.com,North,3765.462360883426,6659.303721216861,2023-02-19,Beauty
+Jennifer  Anderson,user407@mail.com,northeast,0.0,12292.677590646788,02/12/2023,electronics 
+David  Davis,user920@gmail.com,South,0.0,-557.4358512829095,07-10-2023,CLOTHING
+William  Jones,user817@mail.com,  Central,1941.5112975768673,,2023-03-29,Furniture
+Jennifer  Garcia,user866@outlook.com,northeast,253.28745531250684,912.2271596718022,2023-05-17,Furniture
+Emma  Jones,user537@yahoo.com,northeast,2401.694870690502,7330.474460905061,2023-06-22,Food
+Jennifer  Johnson,user758@outlook.com,EAST,2711.043897178201,4019.8924458704423,2023-01-29,Clothing
+Tom  Johnson,user1141@mail.com,South,2903.620070542336,10061.345757198382,2023-02-16,electronics 
+Jane  Johnson,user1082@gmail.com,SOUTH,1679.6915459399029,4128.193998384207,2023-12-19,CLOTHING
+William  Williams,user38@company.com,North,4557.498300211388,9620.549027401941,02/08/2023,CLOTHING
+Sarah    JOHNSON,user175@company.com,Central,2006.5336113842309,13375.510881891487,06-25-2023,electronics 
+John    JOHNSON,user245@gmail.com,Central,1147.8207920519772,7640.065916936365,2023-09-03,Beauty
+JANE  smith ,user810@company.com,northeast,3145.8955783246374,13343.94096606195,2023-03-22,electronics 
+Sarah  Smith,@gmail.com,North,,543.0702932895788,2023-03-05,food
+William  Williams,user1090@company.com,  Central,3883.703735442965,11367.880488261577,,Furniture
+john  Smith,user1063@gmail.com,west ,1960.952131476587,13203.994133327196,2023-11-30,Furniture
+Robert  smith ,user784@company.com,North,3049.334667300524,6073.143813405864,2023-02-24,  FURNITURE
+john  Williams,user352@mail.com,SOUTH,3266.450831483283,14022.861230953455,,CLOTHING
+Emma  Garcia,test@,North,120.93798404165621,5388.474894423442,2023-05-05,  FURNITURE
+Mike  Williams,user154@mail.com,East,4672.059643857277,,2023-06-04,Food
+William    JOHNSON,user638@company.com,East,1073.7485710103115,10397.477463802383,2023-10-01,Furniture
+William  Lee,user961@outlook.com,northeast,2357.9537435627853,8016.9653032254755,2023-08-20,Beauty
+Jane    JOHNSON,user662@company.com,west ,2527.867621282615,14493.719741040108,2023-10-25,food
+Tom  Davis,user853@yahoo.com,west ,2147.6620936580707,6037.333555427294,2023-05-04,  FURNITURE
+John  Brown,user942@gmail.com,Central,395.11115787696093,10501.251141410685,2023-08-01,food
+Emma  Taylor,user287@mail.com,Central,1684.9091041353179,13995.772891804292,2023-10-15,Electronics
+William  Brown,@gmail.com,East,3390.721355118066,1979.4511044406659,2023-09-18,  FURNITURE
+Jennifer  Garcia,  user980@gmail.com  ,North,1362.7822581343041,3686.61752638625,2023-09-08,Beauty
+Michael  smith ,user685@mail.com,South,4156.335442631097,13534.305319346766,,electronics 
+Jennifer  smith ,user1087@outlook.com,North,4809.001975097013,9475.365975823552,2023-12-24,Food
+JANE  Smith,user1002@yahoo.com,northeast,4232.6057255185015,6087.020533165258,2023-09-30,electronics 
+William  Lee,user569@gmail.com,North,1090.0306049161413,4096.930347942431,2023-07-24,CLOTHING
+Emma  Garcia,user691@company.com,  Central,1664.2338699372385,14561.264593854588,2023-11-23,  FURNITURE
+John  Garcia,user734@gmail.com,North,1210.772414486764,4694.446612975361,2023-01-05,CLOTHING
+Robert    JOHNSON,user792@mail.com,North,3333.6445433726726,,2023-03-04,electronics 
+Jennifer  Lee,user17@company.com,North,1285.8613160641394,,2023-01-18,food
+Mary  smith ,test@,North,3310.6523116987596,9073.618905421134,2023-05-08,food
+Lisa  Davis,user322@yahoo.com,Central,4043.4499407561743,5187.894158465791,2023-11-19,food
+Emma  Smith,user255@company.com,South,2003.1329608286728,6696.136159314794,2023-09-13,  FURNITURE
+JANE  Davis,  user1053@gmail.com  ,North,2083.1211402805093,9995.100000103575,2023-11-20,Food
+William  Anderson,user982@gmail.com,East,2124.7240634881723,13934.7655039623,2023-09-10,Furniture
+David  Taylor,user927@company.com,south,0.0,3541.5917268681483,2023-07-17,Electronics
+Jennifer  Garcia,  user980@gmail.com  ,North,1362.7822581343041,3686.61752638625,2023-09-08,Beauty
+JANE  Davis,user786@company.com,West,3784.9577337171795,3196.0779241008318,2023-02-26,Beauty
+John  Brown,user190@mail.com,East,4131.134012142518,,2023-07-10,Food
+Mike  smith ,user115@gmail.com,North,4661.196825831931,4185.77204794979,2023-04-26,Electronics
+JANE  Wilson,user992@gmail.com,northeast,2687.4938351369015,3832.1959065714755,2023-09-20,CLOTHING
+William  Johnson,user777@outlook.com,North,2408.806030619575,12895.300031090745,2023-02-17,CLOTHING
+Jane    JOHNSON,user1023@,SOUTH,1848.8494633971636,,2023-10-21,Clothing
+Jennifer  Wilson,user606@yahoo.com,northeast,1452.2577972882577,3203.337359787832,2023-08-30,Furniture
+Sarah  Garcia,user180@yahoo.com,South,2807.350540711424,10316.21106405147,2023-06-30,CLOTHING
+Mary  Anderson,user301@company.com,  Central,2582.6109834691197,3388.4162143014933,2023-10-29,Food
+John  smith ,user496@gmail.com,North,2237.0768387696753,3311.141577461756,12-05-2023,CLOTHING
+David  Anderson,user348@gmail.com,East,2805.063221085659,,2023-12-15,Beauty Products
+Lisa  Martinez,user1106@mail.com,North,4763.11238952794,11387.471057687233,2023-01-12,Clothing
+David  Martinez,user36@company.com,  Central,274.98987715719,12120.926187766634,2023-02-06,Furniture
+Michael  Garcia,user744@company.com,west ,3901.3292170918357,4359.0375850848,2023-01-15,Electronics
+Jennifer  Lee,user1155@company.com,North,2002.6729846523447,6740.018132250212,2023-03-02,Electronics
+Emma  Brown,user1073@mail.com,East,2373.5638678468276,-303.1739670693961,2023-12-10,Beauty Products
+Sarah    JOHNSON,user517@yahoo.com,North,890.9410124343335,8286.236297708372,06/02/2023,Beauty
+Tom  Davis,user476@outlook.com,SOUTH,2323.690631962687,4801.746769202352,2023-04-22,Clothing
+John    JOHNSON,user157@company.com,  North  ,,3423.9863844817255,2023-06-07,Furniture
+Emma  Taylor,user16@company.com,SOUTH,1130.1272960332526,130.94011224121,2023-01-17,Clothing
+William  Lee,user546@outlook.com,west ,1704.2539351568942,2997.506435816475,2023-07-01,Beauty
+Mary  Davis,user658@mail.com,northeast,776.1408143751486,4226.623810056687,2023-10-21,Furniture
+Michael  Taylor,user1050@yahoo.com,North,132.46933265886915,14973.686984847933,2023-11-17,Furniture
+Jennifer  Davis,user1019@,North,4570.486947082389,7069.455263082487,2023-10-17,Beauty Products
+Sarah  Brown,user1074@outlook.com,Central,3271.6244467293504,2075.3537545187874,2023-12-11,Clothing
+Jennifer  Lee,user959@yahoo.com,  Central,1015.0434439182212,8157.407906378089,2023-08-18,Furniture
+Jennifer  Taylor,user935@gmail.com,northeast,3653.6606760911773,,2023-07-25,food
+john    JOHNSON,  user283@gmail.com  ,South,1482.7256320164654,,2023-10-11,  FURNITURE
+Lisa  Garcia,user797@mail.com,northeast,4770.481408756963,,09-03-2023,electronics 
+JANE  Garcia,user225@gmail.com,northeast,4743.8451120608925,1893.634427632454,2023-08-14,CLOTHING
+Tom  Williams,  user26@gmail.com  ,North,3069.2107150504557,3945.8038832838793,2023-01-27,  FURNITURE
+Tom    JOHNSON,user437@outlook.com,West,,509.3113814434743,2023-03-14,Beauty Products
+Mary  Wilson,user710@gmail.com,Central,2997.0635322765197,187.38444551870342,2023-12-12,Furniture
+William  Garcia,user229@company.com,south,4638.235914338985,9206.008695847568,18-08-2023,Electronics
+Robert    JOHNSON,  user37@gmail.com  ,North,2577.3747494248214,,02-07-2023,Food
+Michael  Martinez,user749@outlook.com,South,4438.187506877418,-527.79492398294,2023-01-20,Beauty
+Tom  smith ,user469@company.com,Central,-71.801271794701,3727.294989804619,2023-04-15,Furniture
+Tom  Williams,user812@gmail.com,North,,1435.8182454116172,2023-03-24,Furniture
+Jane  Johnson,user503@,SOUTH,4423.645405432442,5128.407981123281,2023-05-19,food
+Sarah  Garcia,user687@company.com,North,3371.5142536379035,1223.6414222925453,,Food
+Emma  smith ,user639@outlook.com,South,1866.4589646856423,14236.978415609581,2023-10-02,food
+Michael  Taylor,  user1143@gmail.com  ,northeast,1229.5338692378034,12204.963498596117,2023-02-18,  FURNITURE
+Jane  Martinez,user1070@,North,357.91520305217034,175.67431333833542,2023-12-07,Clothing
+John  Johnson,user1161@yahoo.com,  North  ,4834.779993435732,-317.45370556907403,2023-03-08,Furniture
+John  Martinez,user800@company.com,EAST,623.3242570721317,8221.742851612364,2023-03-12,  FURNITURE
+Michael  Martinez,user160@gmail.com,  North  ,1693.9434273752167,4593.644361115918,2023-06-10,Food
+Robert  Anderson,user956@yahoo.com,North,3925.85114516865,13634.642380154917,2023-08-15,Furniture
+David  Martinez,user821@outlook.com,northeast,2953.2333161353713,11487.348811233993,2023-04-02,Furniture
+Robert  Wilson,user1088@yahoo.com,North,962.2919149029904,10695.71507352776,2023-12-25,CLOTHING
+David    JOHNSON,user877@gmail.com,  North  ,4837.992392332973,3038.9157258885502,2023-05-28,Beauty
+john  Johnson,user913@gmail.com,Central,3706.7803725988547,,07/03/2023,Beauty Products
+Michael  Brown,user152@,North,2322.6639152690705,12512.210532721941,02-06-2023,  FURNITURE
+JANE  Johnson,user1170@mail.com,  Central,287.173646171002,1057.3655720237045,03-17-2023,  FURNITURE
+Lisa  Martinez,user509@yahoo.com,  Central,-226.64189892656412,12787.903861279092,2023-05-25,Beauty Products
+Jane  Brown,user1075@mail.com,North,1003.7481626091666,8617.252631081366,2023-12-12,Clothing
+Emma  Martinez,user103@company.com,East,3662.07393716224,6626.856730990218,2023-04-14,Furniture
+JANE  Lee,user586@mail.com,EAST,686.552605504735,8763.663824136502,2023-08-10,CLOTHING
+Mary  Anderson,user1133@mail.com,North,2600.0767905136145,13325.36410945993,2023-02-08,food
+Mary    JOHNSON,user53@gmail.com,  North  ,3275.0026324780174,13501.246580293146,2023-02-23,Beauty
+Sarah  Martinez,user151@outlook.com,SOUTH,3821.323878719097,5382.76831154625,2023-06-01,Clothing
+JANE  Williams,user403@outlook.com,northeast,0.0,4362.739838265783,2023-02-08,Clothing
+Tom  Martinez,user207@mail.com,North,2031.0507654558764,14485.184655549256,2023-07-27,Clothing
+Emma    JOHNSON,user202@company.com,west ,,8735.991238448842,2023-07-22,Beauty
+Lisa    JOHNSON,user8@mail.com,North,2815.8914258907685,12946.950207496879,2023-01-09,CLOTHING
+john    JOHNSON,user1014@outlook.com,North,153.9953270824857,10354.461899175263,2023-10-12,CLOTHING
+David  Johnson,user1060@company.com,  Central,2931.247149064907,,2023-11-27,Clothing
+Jane  Williams,test@,West,2953.78839550413,4609.08542563845,2023-03-29,Furniture
+Robert  Garcia,user253@outlook.com,northeast,2488.050134535732,211.20079221656914,2023-09-11,food
+Jane  Jones,user896@outlook.com,North,4492.1167256918525,4200.334155424788,06/16/2023,Furniture
+Michael    JOHNSON,user1120@gmail.com,northeast,2710.823711019714,9213.66956712561,2023-01-26,food
+John  Davis,user880@outlook.com,West,4494.878320115845,-651.1378373177865,2023-05-31,CLOTHING
+Robert  Taylor,user60@company.com,SOUTH,483.365886937514,6607.691485921418,2023-03-02,  FURNITURE
+Emma  Jones,user623@gmail.com,North,4520.9569553563015,8335.287961678547,2023-09-16,Beauty
+Mike  Brown,user345@yahoo.com,North,2239.714338856973,-808.2682121410622,2023-12-12,CLOTHING
+Jane  Anderson,user1101@yahoo.com,northeast,4638.192432622028,13841.127440507416,01-07-2023,Beauty Products
+Jennifer  Jones,user262@company.com,North,671.5496142543943,11110.063784707136,,  FURNITURE
+Robert  Williams,user150@gmail.com,North,4051.60840752377,14760.571008121793,2023-05-31,Clothing
+William  Jones,user472@company.com,northeast,3071.3686018257217,6097.642696803116,2023-04-18,electronics 
+Mike  Anderson,user640@outlook.com,  North  ,2165.9593144251107,,03-10-2023,  FURNITURE
+John  Jones,user593@company.com,North,3153.493750917147,1413.3194265228028,2023-08-17,food
+Emma  Davis,@gmail.com,North,3490.017940748086,6927.251598258018,2023-07-29,Beauty
+John  Davis,user550@company.com,North,4338.794758521516,-508.8252881985079,2023-07-05,CLOTHING
+Jane  Anderson,user928@outlook.com,North,3619.6051689162773,12037.344600909864,2023-07-18,electronics 
+JANE  Johnson,user488@yahoo.com,south,3045.193116775665,,2023-05-04,Beauty
+Mary  Wilson,user564@outlook.com,North,2965.6494503555123,9714.040903844641,2023-07-19,electronics 
+Emma  Garcia,user146@yahoo.com,North,822.3772661328857,91634.687317471,2023-05-27,Clothing
+Michael  Davis,user402@outlook.com,West,1855.8712275286034,6342.101371960795,2023-02-07,Furniture
+Michael  smith ,user954@mail.com,SOUTH,1442.6855781765162,13249.177065515232,2023-08-13,Beauty
+William  Williams,user700@outlook.com,EAST,4880.105151817217,485.8514467173287,2023-12-02,Furniture
+Mary  Brown,user659@gmail.com,North,532.6630776961824,,22-10-2023,CLOTHING
+JANE  Lee,user463@gmail.com,North,2056.842984438817,4528.4902962919305,09-04-2023,  FURNITURE
+Mary  Johnson,  user186@gmail.com  ,North,1464.2129905215845,-606.0114505106844,06-07-2023,Clothing
+Emma  Smith,user608@gmail.com,south,,1971.6726360279154,2023-09-01,CLOTHING
+John  Garcia,user143@mail.com,SOUTH,4484.626696903665,11330.430630775732,2023-05-24,Furniture
+Emma    JOHNSON,  user751@gmail.com  ,North,3546.5413842094804,13612.312002363555,2023-01-22,Electronics
+David    JOHNSON,user981@yahoo.com,northeast,1624.2960778878735,10438.760376292077,2023-09-09,Furniture
+Mike  Garcia,user197@company.com,  North  ,1408.203795752808,4563.389162261969,2023-07-17,Furniture
+Sarah  Wilson,user883@gmail.com,west ,3350.3210727950695,5562.901731437201,2023-06-03,Furniture
+John  Davis,user279@mail.com,EAST,4942.6839201192315,9592.579743935261,2023-10-07,CLOTHING
+Jennifer  Jones,user293@yahoo.com,West,3908.607672049114,,2023-10-21,CLOTHING
+JANE  Williams,user1189@yahoo.com,North,,3565.264306426746,2023-04-05,  FURNITURE
+Robert  Martinez,user400@mail.com,south,4059.1258804993518,3169.2239444082506,2023-02-05,Electronics
+Emma    JOHNSON,email,northeast,2346.7094059260926,10438.561111948411,2023-05-03,food
+Emma    JOHNSON,user202@company.com,west ,,8735.991238448842,2023-07-22,Beauty
+Mary  Lee,user835@gmail.com,South,79.93286376069317,1061.0613044297706,04-16-2023,Beauty
+Mary  Anderson,user246@yahoo.com,North,1169.0914015022852,14390.35521000781,2023-09-04,electronics 
+John  Davis,user862@gmail.com,west ,4929.552835449419,12015.408743841588,2023-05-13,CLOTHING
+Tom  Johnson,user10@,west ,1301.3522978780763,13655.18093201899,2023-01-11,electronics 
+Emma  smith ,user384@,northeast,177.16374210357043,7429.727558183026,2023-01-20,Food
+Emma  Jones,user854@outlook.com,East,1345.667945665688,,05/05/2023,  FURNITURE
+William  Williams,user219@yahoo.com,South,3996.194809264876,6300.798101451751,2023-08-08,Electronics
+William  Smith,user641@gmail.com,northeast,3738.812976319631,12190.842493360058,10-04-2023,  FURNITURE
+Robert  Wilson,user1@outlook.com,West,4664.997653232944,-676.291994899239,2023-01-02,CLOTHING
+Michael  Anderson,user112@yahoo.com,North,,1731.4154910614861,2023-04-23,  FURNITURE
+Jennifer  Taylor,user698@company.com,  North  ,2934.0117978998096,7307.336102621626,2023-11-30,CLOTHING
+John    JOHNSON,user177@yahoo.com,North,4145.145641199368,14875.2027101223,2023-06-27,electronics 
+Michael  smith ,user951@mail.com,northeast,2450.8390382440043,1178.602034138224,2023-08-10,CLOTHING
+Mary  Wilson,user1192@outlook.com,East,1865.0604545297579,11168.186019338784,08-04-2023,Food
+Jennifer  Johnson,user441@outlook.com,  Central,538.0414396975855,1037.3213926685567,03/18/2023,  FURNITURE
+Lisa  smith ,user663@,EAST,1194.8356451639795,13380.57764053619,2023-10-26,Furniture
+JANE  Anderson,user1169@mail.com,North,,1262.1086095001954,2023-03-16,CLOTHING
+John  Smith,user317@mail.com,North,3684.048732256149,2096.9709253529772,2023-11-14,Beauty
+Mike  Williams,user648@gmail.com,North,954.9262732691683,9784.286262671747,2023-10-11,CLOTHING
+William  Davis,user709@gmail.com,East,2283.7697396619164,11237.943261678904,11-12-2023,Beauty
+John  Jones,user972@mail.com,SOUTH,1865.6516871990284,11591.521803094352,2023-08-31,Clothing
+Mike  Smith,user627@mail.com,south,3812.0274475623874,413.4498466609826,2023-09-20,Beauty Products
+Jane  Taylor,user632@gmail.com,Central,1901.038315671384,9098.414610567188,2023-09-25,Clothing
+William  Lee,user569@gmail.com,North,1090.0306049161413,4096.930347942431,2023-07-24,CLOTHING
+john  Taylor,user1196@company.com,EAST,1246.2116580549666,7825.545326639382,2023-04-12,Beauty Products
+Lisa  smith ,user795@company.com,SOUTH,247.06662525648144,8611.072474497605,2023-03-07,Electronics
+Tom    JOHNSON,test@,south,4134.796287735174,9903.453676948426,2023-10-08,  FURNITURE
+Mary  Jones,user1012@gmail.com,SOUTH,1742.2355555508475,82302.3472048298,2023-10-10,  FURNITURE
+JANE  Martinez,user556@yahoo.com,  North  ,719.3257028786309,,2023-07-11,electronics 
+Michael  Brown,user681@company.com,west ,986.5191723322567,14978.556018125866,2023-11-13,Beauty
+Robert  Brown,user577@,EAST,2466.4794927885296,3679.650775118128,2023-08-01,electronics 
+Michael  Brown,user1109@yahoo.com,  North  ,2913.7820001074806,7036.034431259448,2023-01-15,Food
+David  smith ,user524@outlook.com,North,3378.329573353587,6722.170269305331,2023-06-09,Electronics
+Robert  Martinez,user1059@company.com,SOUTH,2361.0465906593668,12085.178770651739,2023-11-26,Food
+Jennifer  Davis,invalid_email,northeast,3923.0077704532996,7608.304078170941,2023-06-25,Furniture
+John  Wilson,user748@yahoo.com,west ,1433.2542712285679,8284.962841271623,2023-01-19,Beauty Products
+Mary  Brown,user1183@gmail.com,south,3401.867585024763,6683.550613718216,2023-03-30,Furniture
+John    JOHNSON,user484@mail.com,  Central,,,2023-04-30,Beauty Products
+Robert  Wilson,user95@mail.com,East,1101.614022117591,7565.499531070591,2023-04-06,electronics 
+john    JOHNSON,user1020@mail.com,  North  ,3124.872294860712,,2023-10-18,Beauty
+William  smith ,user563@mail.com,East,3667.854135444928,10005.788061672436,2023-07-18,Electronics
+Mike  Brown,user742@company.com,  North  ,4393.388026685686,7327.586346226161,2023-01-13,Beauty
+Tom  Martinez,user863@company.com,west ,4707.9119967434635,6452.142580461449,14-05-2023,Clothing
+John  Lee,user891@gmail.com,East,0.0,1168.856621836632,2023-06-11,Furniture
+Robert  Taylor,user1038@company.com,North,2735.7379684814805,6954.95533953867,2023-11-05,Electronics
+Jennifer  Smith,user206@gmail.com,North,2230.8389636609213,6264.219875459453,2023-07-26,  FURNITURE
+Lisa  Taylor,user392@company.com,North,4878.591490154408,10374.787676445123,2023-01-28,Food
+David  Williams,user794@company.com,West,1141.5184963264076,,03/06/2023,Beauty
+JANE  Taylor,user870@mail.com,  Central,3757.367596758973,,2023-05-21,Beauty
+Sarah  Brown,user397@gmail.com,northeast,3462.086539908317,2848.084339705548,2023-02-02,Food
+David  Smith,user766@gmail.com,North,1729.64803649577,2111.179442467467,2023-02-06,  FURNITURE
+Jennifer  Smith,user1173@company.com,East,0.0,,2023-03-20,Food
+Tom  Martinez,user1028@outlook.com,East,3705.802964314969,5133.473945491304,2023-10-26,Beauty Products
+Tom  Anderson,user642@yahoo.com,northeast,2021.4887179908194,12794.341877982042,2023-10-05,Electronics
+Jane  Wilson,user612@yahoo.com,North,2809.1545733552266,,2023-09-05,Furniture
+Lisa  Martinez,user960@mail.com,northeast,1921.0704911994578,10569.180688924946,2023-08-19,Electronics
+Mike  Taylor,user725@outlook.com,North,2589.247781613492,4157.499417998133,2023-12-27,  FURNITURE
+john  Smith,user683@gmail.com,North,3041.349262089583,5543.965939104727,2023-11-15,electronics 
+Michael  Williams,user98@gmail.com,  North  ,1816.0051225351995,3723.3817059369667,2023-04-09,Furniture
+Lisa  Anderson,user804@yahoo.com,North,3887.4109675503273,287.4094060443112,2023-03-16,Beauty
+Robert  Johnson,user406@yahoo.com,west ,3863.713744316249,878.9586387045183,11-02-2023,Clothing
+Jane  Garcia,  user502@gmail.com  ,North,2582.951863217769,13388.909637125307,,Beauty
+Jennifer  Anderson,user1071@yahoo.com,Central,4860.634241561149,3041.9873746578623,2023-12-08,Furniture
+William  Johnson,user1056@company.com,west ,2564.346024936721,13782.44702716137,2023-11-23,Electronics
+Sarah  smith ,user929@yahoo.com,west ,,,2023-07-19,  FURNITURE
+Jennifer  Smith,user779@company.com,North,2440.113808330019,8373.907797389902,2023-02-19,food
+Emma  Garcia,user200@mail.com,northeast,0.0,,2023-07-20,  FURNITURE
+Emma  smith ,user134@mail.com,South,2184.6076554682113,6536.641634805269,2023-05-15,electronics 
+JANE  Lee,user1051@yahoo.com,EAST,3340.459064308689,2949.036714426453,2023-11-18,Furniture
+Sarah  Johnson,user40@gmail.com,North,298.70289862376154,4518.410085341904,2023-02-10,CLOTHING
+john  Williams,user1017@mail.com,North,479.19750959841906,7357.529910421313,2023-10-15,CLOTHING
+David  Johnson,user230@,North,2129.0201667029546,2692.059217959746,2023-08-19,food
+David  Taylor,user378@company.com,South,3349.754570152893,5973.438369538629,2023-01-14,CLOTHING
+David  Williams,user288@mail.com,North,2528.519082891523,7807.355329339227,2023-10-16,electronics 
+Emma  Davis,user418@mail.com,south,3960.5734657214157,14837.967254720126,2023-02-23,Clothing
+Emma  Williams,user391@company.com,Central,3276.90928453418,6964.024595659399,2023-01-27,CLOTHING
+Tom  Lee,user592@company.com,North,4458.75935453612,4268.527270216909,2023-08-16,Electronics
+John  Smith,user1162@yahoo.com,West,4450.61034104925,8597.656366614909,2023-03-09,  FURNITURE
+Sarah  Taylor,user1086@gmail.com,  North  ,528.6380709484573,1144.5120559848858,2023-12-23,Food
+Jane  Martinez,user647@company.com,West,3837.7094770842405,82375.98977850816,2023-10-10,  FURNITURE
+Michael  Garcia,user1152@yahoo.com,EAST,4632.845503495411,105.9830059775641,2023-02-27,electronics 
+Jane  Taylor,user520@mail.com,East,4948.051400252396,9141.214147737917,2023-06-05,Clothing
+Jennifer    JOHNSON,user64@yahoo.com,North,3355.946138169026,1216.9046477031945,2023-03-06,Furniture
+Tom  Smith,user14@company.com,SOUTH,916.8595436452486,2429.7959105086384,2023-01-15,food
+Jane  Martinez,user1180@yahoo.com,SOUTH,4216.028937336731,12511.612664439706,2023-03-27,Furniture
+Lisa  Johnson,user@,West,3796.7919137401354,1328.2557530829622,2023-12-01,Clothing
+John  Garcia,user492@gmail.com,North,3041.5786325881168,5818.209623863398,2023-05-08,CLOTHING
+Michael  Wilson,  user379@gmail.com  ,North,2884.5821229221438,11973.237397115246,2023-01-15,Clothing
+Jane  Garcia,user187@company.com,  Central,3774.3695174037503,8644.13419779935,2023-07-07,electronics 
+Emma  Garcia,user763@mail.com,EAST,4531.230045102052,6490.892496456283,2023-02-03,Beauty
+Tom    JOHNSON,user216@yahoo.com,West,1570.7212642552909,1478.6754600641152,2023-08-05,Furniture
+Jane  smith ,user791@gmail.com,Central,3290.8904750672928,11139.159780157584,2023-03-03,Beauty
+Michael  Smith,user1076@,south,2590.289963963657,14010.537841148649,2023-12-13,CLOTHING
+Emma  Garcia,user878@outlook.com,South,4787.817421071991,10173.786209052194,2023-05-29,Beauty Products
+Robert  Wilson,user337@gmail.com,EAST,3647.852213688776,8176.027947347919,2023-12-04,food
+Tom    JOHNSON,user719@gmail.com,  Central,3000.448073016704,10070.396917469277,2023-12-21,Beauty
+Mary  Anderson,  user295@gmail.com  ,west ,0.0,7246.413941492426,2023-10-23,Food
+Jennifer  Taylor,user1016@gmail.com,SOUTH,4092.4434538480364,,2023-10-14,Beauty
+Lisa  Anderson,user455@outlook.com,North,3967.4782650095294,13294.835709425908,2023-04-01,electronics 
+Jennifer  Johnson,user815@mail.com,North,-427.2316769945964,161.18242317198195,,Clothing
+Jane  Martinez,user269@yahoo.com,North,654.4520038252252,4435.89090451348,2023-09-27,Electronics
+John  Davis,user995@gmail.com,northeast,4262.21190206366,7613.52556581617,2023-09-23,CLOTHING
+Robert  Williams,user201@mail.com,EAST,4892.85619593144,2692.0172266737604,2023-07-21,Electronics
+john  Lee,user161@mail.com,South,4232.068521073682,1158.4575789097844,2023-06-11,CLOTHING
+John  Anderson,user729@mail.com,West,1197.614393987896,8986.264635417676,2023-12-31,Furniture
+Emma  smith ,user401@company.com,North,721.6571730717825,9994.092193358632,2023-02-06,Beauty
+Sarah  Davis,user702@company.com,Central,1753.2535083547384,123.85769448052952,2023-12-04,food
+Lisa  Martinez,user1129@outlook.com,SOUTH,4273.920073999601,5213.290472388525,2023-02-04,Furniture
+William  Martinez,  user565@gmail.com  ,northeast,2989.2141281200884,9567.876018474282,2023-07-20,Clothing
+john  Jones,user1021@gmail.com,west ,711.7934892772092,1884.227148657925,10-19-2023,  FURNITURE
+Lisa  Wilson,user1025@outlook.com,North,1694.253984205576,326.0955657916833,2023-10-23,electronics 
+Mike  Smith,user1104@,South,4796.415772292529,13726.439691650636,2023-01-10,electronics 
+Mary  Smith,user205@outlook.com,west ,3371.9111275755813,3250.3257441837764,2023-07-25,  FURNITURE
+Jane  Brown,user34@mail.com,North,2404.6546991542455,7543.270194549601,,electronics 
+Jane  Smith,user775@company.com,North,4330.0291552835915,3770.5888839102977,2023-02-15,Beauty Products
+Emma  Smith,user508@outlook.com,northeast,2851.7912031947135,,2023-05-24,CLOTHING
+Emma  Garcia,invalid_email,northeast,3587.7435924168844,4038.0663163289487,2023-04-20,  FURNITURE
+John  Brown,user91@gmail.com,SOUTH,4526.580886219594,10764.46530352085,2023-04-02,Food
+Jennifer  Martinez,  user897@gmail.com  ,East,585.3673221381159,9544.952981303384,2023-06-17,Electronics
+Mary  Wilson,user564@outlook.com,North,2965.6494503555123,9714.040903844641,2023-07-19,electronics 
+Mary  Williams,user776@gmail.com,North,435.3897720634095,12476.472893822729,02-16-2023,Clothing
+Robert  Martinez,user241@mail.com,East,4526.004292467447,9438.880739316606,2023-08-30,Clothing
+Jane  Martinez,user13@yahoo.com,North,4233.3482149053725,76573.96231409104,2023-01-14,Electronics
+Jennifer  Johnson,user315@yahoo.com,North,1101.053172720112,9532.968384793952,2023-11-12,Beauty Products
+David  Lee,  user600@gmail.com  ,North,2797.912244428283,8787.70849788994,24-08-2023,  FURNITURE
+john  Johnson,user387@gmail.com,West,1021.4162976955199,5077.278671457398,2023-01-23,Beauty Products
+JANE  Lee,user166@,  North  ,1195.8264747692917,6840.264712177896,2023-06-16,Food
+Michael  Anderson,user840@outlook.com,North,2756.052461241693,1781.3241133015777,2023-04-21,Beauty Products
+Jennifer  Martinez,user20@gmail.com,North,3155.2782286988563,,2023-01-21,food
+Michael  Lee,user646@gmail.com,  North  ,3768.830675650146,,2023-10-09,Food
+john  Smith,user1154@company.com,North,700.4912951335789,2953.1952621309797,,Beauty Products
+Lisa  Wilson,user831@mail.com,  North  ,1241.9788895622075,12569.264991176226,2023-04-12,electronics 
+David  Williams,user562@outlook.com,South,1804.1670557813698,11460.423376892591,2023-07-17,electronics 
+john  Davis,user87@yahoo.com,West,4570.501768086209,4803.460369344583,2023-03-29,Electronics
+John  Anderson,user686@mail.com,North,571.7368181124882,4958.980243918022,2023-11-18,food
+John  Taylor,user957@gmail.com,North,575.4937500599627,,2023-08-16,Furniture
+john  Brown,user189@,west ,2021.2275800921577,14297.232398641707,07/09/2023,Beauty
+john    JOHNSON,user975@yahoo.com,North,2844.9672965861996,5355.097690529047,,Electronics
+Jane  Wilson,user699@,south,4561.997893035961,226.58412124742168,2023-12-01,  FURNITURE
+Mary  smith ,user510@mail.com,South,612.0261795151191,,2023-05-26,Food
+Jane  Johnson,user1082@gmail.com,SOUTH,1679.6915459399029,4128.193998384207,2023-12-19,CLOTHING
+Tom  smith ,user474@mail.com,North,,11532.459744982889,2023-04-20,  FURNITURE
+William  Garcia,user856@gmail.com,North,992.1680267204854,3970.93680095029,2023-05-07,Beauty
+Jane  Wilson,user747@mail.com,North,,6239.06431037968,2023-01-18,Beauty Products
+JANE  Anderson,user252@outlook.com,  North  ,3774.718271053147,6885.384088194318,2023-09-10,Food
+William  Anderson,user21@yahoo.com,South,1198.6759115207221,6724.95210291718,2023-01-22,food
+John  Garcia,user459@company.com,Central,3408.531284820377,7665.507062753698,2023-04-05,Beauty
+Mary  Wilson,user1184@company.com,North,409.69465852672573,4618.887288375135,2023-03-31,CLOTHING
+Tom  Anderson,user276@gmail.com,northeast,222.9492697096428,12492.697006445836,2023-10-04,Clothing
+Mary  Brown,user955@yahoo.com,West,2443.3155212786787,11315.634353607042,2023-08-14,  FURNITURE
+John  Garcia,user1089@yahoo.com,  North  ,442.1050925414355,12910.242304707497,2023-12-26,Furniture
+Mary  Taylor,  user385@gmail.com  ,EAST,1572.2724876777588,13774.812522167149,2023-01-21,Food
+Michael  Brown,user805@,  Central,3851.4513914060663,,03/17/2023,Furniture
+john    JOHNSON,user343@company.com,west ,1128.5623291523827,8094.231565062379,2023-12-10,Furniture
+Michael    JOHNSON,user769@outlook.com,northeast,863.2198741984259,5266.109542415076,2023-02-09,Beauty
+John    JOHNSON,user130@outlook.com,  North  ,1516.9701868907775,12533.427967555841,2023-05-11,Furniture
+Tom  Wilson,user871@yahoo.com,Central,3115.0613705961664,13994.308901151,2023-05-22,Electronics
+Robert  Jones,user1123@outlook.com,North,3457.275137155496,8274.651147399294,2023-01-29,Food
+john  Davis,user87@yahoo.com,West,4570.501768086209,4803.460369344583,2023-03-29,Electronics
+Lisa  Taylor,user330@company.com,North,0.0,14477.436162377206,2023-11-27,Beauty Products
+Tom  smith ,  user630@gmail.com  ,East,4028.5884182582254,14535.338889609286,2023-09-23,Beauty Products
+Robert  Smith,user466@outlook.com,SOUTH,788.2470884017002,3065.2682867863055,2023-04-12,Food
+Lisa  Wilson,user121@gmail.com,North,3910.9422182071944,5351.967599455932,2023-05-02,Electronics
+Robert  Wilson,  user1044@gmail.com  ,  Central,1190.4138649601528,11364.463202433748,2023-11-11,Furniture
+Sarah  Smith,user1095@mail.com,West,604.0761617672067,7193.24486205082,2023-01-01,Furniture
+JANE  Williams,user1130@company.com,North,4232.8105739210905,238.72333235906981,2023-02-05,  FURNITURE
+Tom  smith ,user860@company.com,East,3639.3002416699146,3368.9018990240697,2023-05-11,Beauty Products
+Sarah  smith ,user1126@gmail.com,  Central,2689.951561905045,13436.769074218088,2023-02-01,Beauty
